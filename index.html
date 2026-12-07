@@ -34,8 +34,8 @@
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.5;
-  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:20px 48px}
-.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+  padding-left:max(16px, 2.5vw, env(safe-area-inset-left, 0px));padding-right:max(16px, 2.5vw, env(safe-area-inset-right, 0px));padding-block:20px 48px}
+.wrap{max-width:none;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:22px}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 h1,h2,h3{font-family:var(--f-display);font-weight:400;text-wrap:balance;margin:0}
@@ -196,6 +196,19 @@ textarea{min-height:84px;resize:vertical}
 .grp .mono{font-size:12px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+/* wide screens: use the whole width */
+@media (min-width:1000px){
+  .modes{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .opts{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+  .tag,.today p{max-width:70ch}
+}
+@media (min-width:1500px){
+  .tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .entries{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
 /* text switcher */
 .works{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .work{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;display:flex;align-items:baseline;gap:8px;font-weight:500;line-height:1.2}
@@ -877,7 +890,7 @@ VIEWS.bank=()=>{
    ${focusBar()}
    <div class="row" style="gap:18px"><div><span class="lbl">Group by</span><div class="seg" id="gseg">${[["act",CFG.unitWord],["who",CFG.castWord],["theme","Theme"],["none","Number"]].map(([v,l])=>`<button aria-pressed="${BS.group===v}" data-g="${v}">${l}</button>`).join("")}</div></div>
     <div><span class="lbl">Cover</span><div class="seg">${[["none","Nothing"],["quote","Quotes"],["notes","Notes"]].map(([v,l])=>`<button aria-pressed="${BS.cover===v}" data-c="${v}">${l}</button>`).join("")}</div></div></div>
-   <div>${groups(list).map(([g,items])=>`${g?`<h3 class="grp">${esc(g)} <span class="mono">${items.length} quote${items.length>1?"s":""}</span></h3>`:""}${items.map(entry).join("")}`).join("")||`<p class="muted">No quotations match these filters. Try clearing one.</p>`}</div>
+   <div>${groups(list).map(([g,items])=>`${g?`<h3 class="grp">${esc(g)} <span class="mono">${items.length} quote${items.length>1?"s":""}</span></h3>`:""}<div class="entries">${items.map(entry).join("")}</div>`).join("")||`<p class="muted">No quotations match these filters. Try clearing one.</p>`}</div>
    <div class="answer"><span class="kind">Context</span><ul class="list">${CTX.map(c=>`<li><b>${esc(c.name)}:</b> ${esc(c.text)} <span class="mono">Use with ${c.links.map(n=>"#"+n).join(", ")}</span></li>`).join("")}</ul></div>
    <div class="row" data-dl ${CAP.downloads?"":"hidden"}><button class="btn" id="dldeck">Export flashcards (CSV for Anki or Quizlet)</button><button class="btn" id="dlweak">Export my weakest 8</button><span class="mono" id="dlmsg"></span></div>
    <div class="row" id="resetrow"><button class="btn ghost danger" id="reset">Reset my progress</button></div>
