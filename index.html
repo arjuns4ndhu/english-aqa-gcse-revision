@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="en" data-work="macbeth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English Quote Recall</title>
+<meta name="description" content="GCSE English Literature quotation recall: Macbeth, A Christmas Carol, An Inspector Calls, and the Power & Conflict poems Ozymandias and Remains. Spaced repetition, gap fill, lightning rounds, theme hunts and exam planning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}img{max-width:100%}[hidden]{display:none!important}
+/* Layout: a single reading column, like a prompt book. Candle strip = mastery of every line in the chosen text. */
+:root{
+  --bg:#E8ECE5; --surface:#F6F7F2; --ink:#18201C; --muted:#56625B; --line:#C8D0C5; --accent:#875703; --accent-ink:#FFF8E6; --accent-soft:#EADDBF;
+  --good:#2B6A42; --good-soft:#D2E7D8; --bad:#A0252C; --bad-soft:#F3D6D6; --warn:#7A5A10; --warn-soft:#F1E6C6;
+  --f-display:"IM Fell English", "Iowan Old Style", Georgia, serif;
+  --f-body:"Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --r:10px;
+}
+:root[data-work="macbeth"]{ --bg:#E8ECE5; --surface:#F6F7F2; --ink:#18201C; --muted:#56625B; --line:#C8D0C5; --accent:#875703; --accent-ink:#FFF8E6; --accent-soft:#EADDBF; }
+@media (prefers-color-scheme: dark){ :root[data-work="macbeth"]:not([data-theme="light"]){ --bg:#111714; --surface:#19211D; --ink:#E3E7DF; --muted:#98A49C; --line:#2C3731; --accent:#DCAB4C; --accent-ink:#1B1406; --accent-soft:#3A3020; --good:#76C694; --good-soft:#1C3326; --bad:#EC7A80; --bad-soft:#3C1E22; --warn:#E3C06A; --warn-soft:#3A321C; color-scheme:dark }}
+:root[data-work="macbeth"][data-theme="dark"]{ --bg:#111714; --surface:#19211D; --ink:#E3E7DF; --muted:#98A49C; --line:#2C3731; --accent:#DCAB4C; --accent-ink:#1B1406; --accent-soft:#3A3020; --good:#76C694; --good-soft:#1C3326; --bad:#EC7A80; --bad-soft:#3C1E22; --warn:#E3C06A; --warn-soft:#3A321C; color-scheme:dark }
+:root[data-work="christmas-carol"]{ --bg:#E5EBF2; --surface:#F5F8FB; --ink:#121A26; --muted:#52607A; --line:#C5D0DE; --accent:#1E4F94; --accent-ink:#F2F7FF; --accent-soft:#D2DFF2; }
+@media (prefers-color-scheme: dark){ :root[data-work="christmas-carol"]:not([data-theme="light"]){ --bg:#0E131B; --surface:#161D28; --ink:#E2E8F1; --muted:#93A1B6; --line:#2A3445; --accent:#86B4F2; --accent-ink:#0A1628; --accent-soft:#1F3150; --good:#76C694; --good-soft:#1C3326; --bad:#EC7A80; --bad-soft:#3C1E22; --warn:#E3C06A; --warn-soft:#3A321C; color-scheme:dark }}
+:root[data-work="christmas-carol"][data-theme="dark"]{ --bg:#0E131B; --surface:#161D28; --ink:#E2E8F1; --muted:#93A1B6; --line:#2A3445; --accent:#86B4F2; --accent-ink:#0A1628; --accent-soft:#1F3150; --good:#76C694; --good-soft:#1C3326; --bad:#EC7A80; --bad-soft:#3C1E22; --warn:#E3C06A; --warn-soft:#3A321C; color-scheme:dark }
+:root[data-work="inspector-calls"]{ --bg:#F2E9E7; --surface:#FBF6F5; --ink:#241416; --muted:#6B5457; --line:#DCC9CA; --accent:#8E1F2F; --accent-ink:#FFF3F4; --accent-soft:#F0D3D6; }
+@media (prefers-color-scheme: dark){ :root[data-work="inspector-calls"]:not([data-theme="light"]){ --bg:#170F10; --surface:#211718; --ink:#EEE3E3; --muted:#A8969A; --line:#3A2A2C; --accent:#E58A94; --accent-ink:#2A0A0F; --accent-soft:#4A2328; --good:#76C694; --good-soft:#1C3326; --bad:#EC7A80; --bad-soft:#3C1E22; --warn:#E3C06A; --warn-soft:#3A321C; color-scheme:dark }}
+:root[data-work="inspector-calls"][data-theme="dark"]{ --bg:#170F10; --surface:#211718; --ink:#EEE3E3; --muted:#A8969A; --line:#3A2A2C; --accent:#E58A94; --accent-ink:#2A0A0F; --accent-soft:#4A2328; --good:#76C694; --good-soft:#1C3326; --bad:#EC7A80; --bad-soft:#3C1E22; --warn:#E3C06A; --warn-soft:#3A321C; color-scheme:dark }
+:root[data-work="power-and-conflict"]{ --bg:#F2ECE2; --surface:#FBF8F2; --ink:#231A12; --muted:#6E5E4E; --line:#DDD0BE; --accent:#A3461C; --accent-ink:#FFF5EE; --accent-soft:#F1D9C8; }
+@media (prefers-color-scheme: dark){ :root[data-work="power-and-conflict"]:not([data-theme="light"]){ --bg:#18120D; --surface:#221A13; --ink:#EFE6DA; --muted:#AE9C88; --line:#3A2E22; --accent:#EB9A66; --accent-ink:#2A1206; --accent-soft:#4A2C1A; --good:#76C694; --good-soft:#1C3326; --bad:#EC7A80; --bad-soft:#3C1E22; --warn:#E3C06A; --warn-soft:#3A321C; color-scheme:dark }}
+:root[data-work="power-and-conflict"][data-theme="dark"]{ --bg:#18120D; --surface:#221A13; --ink:#EFE6DA; --muted:#AE9C88; --line:#3A2E22; --accent:#EB9A66; --accent-ink:#2A1206; --accent-soft:#4A2C1A; --good:#76C694; --good-soft:#1C3326; --bad:#EC7A80; --bad-soft:#3C1E22; --warn:#E3C06A; --warn-soft:#3A321C; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.5;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:20px 48px}
+.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-wrap:balance;margin:0}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.muted{color:var(--muted)}
+
+/* header */
+header{display:flex;flex-direction:column;gap:10px}
+.toprow{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(40px,8vw,58px);line-height:1}
+h1 em{color:var(--accent)}
+.tag{font-size:16px;color:var(--muted);max-width:52ch}
+.stats{display:flex;gap:18px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font-family:var(--f-display);font-size:28px;font-weight:400;line-height:1}
+.stat span{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.candles{display:grid;grid-template-columns:repeat(var(--n,10),minmax(0,1fr));gap:4px;align-items:end;height:44px;margin-top:4px}
+.candle{position:relative;height:100%;border:1px solid var(--line);border-radius:3px 3px 2px 2px;background:var(--surface);overflow:hidden}
+.candle i{position:absolute;left:0;right:0;bottom:0;background:var(--accent);transition:height .4s ease}
+.candle.due{border-color:var(--accent)}
+.candlekey{display:flex;justify-content:space-between;gap:8px}
+@media (max-width:560px){.candlekey span:nth-child(2){display:none}}
+
+/* home */
+.today{background:var(--ink);color:var(--bg);border-radius:var(--r);padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.today h2{font-size:30px}
+.today p{margin:4px 0 0;opacity:.8;max-width:44ch}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:10px 18px;font-weight:500}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.today .btn.primary{padding:13px 24px;font-size:18px}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.modes{grid-template-columns:1fr}}
+.mode{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.mode:hover{border-color:var(--accent)}
+.mode h3{font-size:24px}
+.mode p{margin:0;color:var(--muted);font-size:15px}
+.mode .mono{margin-top:4px}
+.why{border-top:1px solid var(--line);padding-top:14px;font-size:15px;color:var(--muted)}
+.why b{color:var(--ink)}
+
+/* play surfaces */
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.back{background:none;border:none;padding:6px 0;color:var(--muted);font-family:var(--f-mono);font-size:13px;letter-spacing:.06em}
+.back:hover{color:var(--ink)}
+.progress{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .3s}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,4vw,30px);display:flex;flex-direction:column;gap:16px;min-width:0}
+.kind{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.quote{font-family:var(--f-display);font-style:italic;font-size:clamp(24px,4.6vw,34px);line-height:1.25;margin:0;text-wrap:pretty}
+.quote u{text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--accent)}
+.quote.sm{font-size:21px}
+.who{font-family:var(--f-mono);font-size:13px;color:var(--muted);letter-spacing:.04em}
+.who b{color:var(--ink);font-weight:500}
+.cue{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}
+.cue dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.cue dd{margin:0}
+.lbl{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+textarea,input[type=text],select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+textarea{min-height:84px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 12px;font-size:15px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.ok{background:var(--good-soft);border-color:var(--good);color:var(--ink)}
+.chip.miss{background:transparent;border:1px dashed var(--warn);color:var(--warn)}
+.chip.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--ink);text-decoration:line-through}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row.end{justify-content:flex-end}
+.answer{border-top:1px dashed var(--line);padding-top:16px;display:flex;flex-direction:column;gap:12px}
+.diff span{border-radius:3px;padding:0 1px}
+.diff .hit{color:var(--good)}
+.diff .gap{background:var(--bad-soft);color:var(--bad)}
+.score{font-family:var(--f-mono);font-size:13px;padding:3px 10px;border-radius:999px;display:inline-block;align-self:flex-start}
+.score.good{background:var(--good-soft);color:var(--good)}
+.score.mid{background:var(--warn-soft);color:var(--warn)}
+.score.low{background:var(--bad-soft);color:var(--bad)}
+.kw .hit{background:var(--good-soft);color:var(--good);border-radius:3px;padding:0 3px}
+.grades{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.grade{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.grade b{font-weight:700}
+.grade small{font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.grade.g1:hover,.grade.g1.sugg{border-color:var(--bad)}
+.grade.g2:hover,.grade.g2.sugg{border-color:var(--warn)}
+.grade.g3:hover,.grade.g3.sugg{border-color:var(--good)}
+.grade.sugg{box-shadow:0 0 0 2px var(--accent-soft)}
+
+/* gap fill */
+.gapq input{display:inline-block;width:auto;min-width:5ch;font-family:var(--f-display);font-style:italic;font-size:.9em;padding:2px 8px;border-radius:6px;border:none;border-bottom:2px solid var(--accent);background:var(--accent-soft);vertical-align:baseline;max-width:100%}
+.gapq input.ok{background:var(--good-soft);border-color:var(--good)}
+.gapq input.bad{background:var(--bad-soft);border-color:var(--bad)}
+.gapq mark,.gapans mark{border-radius:4px;padding:0 4px;font-style:italic}
+.gapans mark.gok{background:var(--good-soft);color:var(--good);box-shadow:inset 0 -2px 0 var(--good)}
+.gapans mark.gbad{background:var(--bad-soft);color:var(--bad);box-shadow:inset 0 -2px 0 var(--bad)}
+.fix{font-family:var(--f-mono);font-size:13px;color:var(--bad)}
+
+/* option grids */
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opts.acts{grid-template-columns:repeat(5,minmax(0,1fr))}
+.opt{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:12px;text-align:left;font-weight:500;display:flex;gap:8px;align-items:baseline}
+.opts.acts .opt{justify-content:center;font-family:var(--f-display);font-size:22px;font-weight:400}
+.opt kbd{font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.opt.ok{background:var(--good-soft);border-color:var(--good)}
+.opt.bad{background:var(--bad-soft);border-color:var(--bad)}
+.timer{font-family:var(--f-display);font-size:34px;font-variant-numeric:tabular-nums;line-height:1}
+.timer.low{color:var(--bad)}
+
+/* tiles (hunt, order, exam) */
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:560px){.tiles{grid-template-columns:1fr}}
+.tile{position:relative;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:12px 14px 12px 44px;font-family:var(--f-display);font-style:italic;font-size:18px;line-height:1.3;min-width:0}
+.tile .mark{position:absolute;left:12px;top:12px;width:22px;height:22px;border-radius:50%;border:1px solid var(--line);font-family:var(--f-mono);font-style:normal;font-size:12px;display:grid;place-items:center;color:var(--muted)}
+.tile[aria-pressed="true"]{border-color:var(--ink)}
+.tile[aria-pressed="true"] .mark{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tile.ok{background:var(--good-soft);border-color:var(--good)}
+.tile.miss{border:1px dashed var(--warn)}
+.tile.wrong{background:var(--bad-soft);border-color:var(--bad)}
+.tile .note{display:block;font-family:var(--f-mono);font-style:normal;font-size:12px;color:var(--muted);margin-top:6px}
+.tile[disabled]{cursor:default}
+.list{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.list li{border-left:2px solid var(--accent);padding-left:12px}
+.ctx{background:var(--accent-soft);border-radius:8px;padding:12px 14px}
+
+/* bank */
+.filters{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}
+@media (max-width:560px){.filters{grid-template-columns:1fr}}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{border:none;background:var(--surface);padding:8px 14px;font-size:14px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.entry{display:grid;grid-template-columns:44px 1fr;gap:12px;border-top:1px solid var(--line);padding:16px 0}
+.num{font-family:var(--f-display);font-size:30px;color:var(--accent);line-height:1}
+.pips{display:flex;gap:3px;margin-top:6px}
+.pips i{width:7px;height:7px;border-radius:2px;background:var(--line)}
+.pips i.on{background:var(--accent)}
+.cover{display:block;width:100%;text-align:left;border:1px dashed var(--line);background:var(--bg);border-radius:6px;padding:8px 10px;color:var(--muted);font-family:var(--f-mono);font-size:12px}
+.notes{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0 0;font-size:15px}
+.notes dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.notes dd{margin:0}
+.danger{color:var(--bad)}
+.big{font-family:var(--f-display);font-size:56px;line-height:1}
+.ai-box{border:1px solid var(--accent);border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.ai-box h4{margin:0;font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:500}
+.ai-box ul{margin:0;padding-left:18px}
+.ai-box .model{font-family:var(--f-display);font-style:italic;font-size:18px;border-left:2px solid var(--accent);padding-left:10px}
+.lvl{display:flex;gap:4px}.lvl i{width:26px;height:8px;border-radius:2px;background:var(--line)}.lvl i.on{background:var(--accent)}
+.syncchip{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.syncchip.on{color:var(--good)}
+.focus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:10px;align-items:end;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+@media (max-width:620px){.focus{grid-template-columns:1fr 1fr}.focus .fcount{grid-column:1/-1}}
+.focus select{padding:8px 10px}
+.fcount{font-family:var(--f-mono);font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.fcount b{font-family:var(--f-display);font-weight:400;font-size:26px;color:var(--ink);line-height:1}
+.fcount button{background:none;border:none;padding:0;color:var(--accent);font-family:var(--f-mono);font-size:12px;text-decoration:underline}
+.candle.off{opacity:.25}
+.grp{font-size:26px;margin-top:18px;display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grp .mono{font-size:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+/* text switcher */
+.works{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.work{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;display:flex;align-items:baseline;gap:8px;font-weight:500;line-height:1.2}
+.work:hover{border-color:var(--accent)}
+.work[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.work small{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;opacity:.7;font-variant-numeric:tabular-nums}
+@media (max-width:560px){.work{padding:7px 11px;font-size:15px}}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="works" id="works" role="tablist" aria-label="Choose a text"></nav>
+  <header>
+    <div class="eyebrow" id="eyebrow"></div>
+    <div class="toprow">
+      <div>
+        <h1 id="h1"></h1>
+        <p class="tag" id="tag" style="margin:6px 0 0"></p>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="candles" id="candles" role="img"></div>
+    <div class="candlekey mono"><span><span id="ckfirst"></span> · <span class="syncchip">Saved on this device</span></span><span>Each candle is one quotation. Taller = more secure.</span><span id="cklast"></span></div>
+  </header>
+  <main id="app" aria-live="polite"></main>
+</div>
+
+<script>
+/* ============================================================
+   English Quote Recall: one page, four texts.
+   Each text keeps its own quotation bank, colour scheme and saved
+   progress (the storage keys match the original single-text pages,
+   so earlier progress in this browser carries over).
+   ============================================================ */
+const WORKS={};
+const WORK_ORDER=['macbeth', 'christmas-carol', 'inspector-calls', 'power-and-conflict'];
+
+/* ---------- DATA ([[ ]] = underlined key word) ---------- */
+WORKS["macbeth"]=(()=>{
+/* ---------- DATA (from Macbeth Quote Bank; [[ ]] = underlined key word) ---------- */
+const Q=[
+{n:1,q:"[[Fair]] is [[foul]], and foul is fair",ref:"A1S1",who:"Witches",g:"The Witches",method:"Chiasmus + chant",meaning:"Good and evil are flipped, so nothing is what it seems",themes:["supernatural","appearance vs reality"]},
+{n:2,q:"For [[brave]] Macbeth—well he deserves that name",ref:"A1S2",who:"Captain",g:"Captain",method:"Adjective + praise from others",meaning:"He starts as a hero, so his fall is more tragic",themes:["tragic hero"]},
+{n:3,q:"All hail, Macbeth, that [[shalt]] be king hereafter!",ref:"A1S3",who:"Third Witch",g:"The Witches",method:"Prophecy + modal verb",meaning:"Sounds like fate, but they never tell him to murder",themes:["fate vs free will","ambition","kingship and tyranny"]},
+{n:4,q:"The [[instruments of darkness]] tell us truths",ref:"A1S3",who:"Banquo",g:"Banquo",method:"Metaphor + Banquo as a foil",meaning:"Evil wins trust with small truths, then destroys; Macbeth ignores this",themes:["supernatural","appearance vs reality","fate vs free will"]},
+{n:5,q:"It is too full o' th' [[milk]] of human kindness",ref:"A1S5",who:"Lady Macbeth",g:"Lady Macbeth",method:"Metaphor (milk = feminine)",meaning:"She sees kindness as weakness; ironic, as he becomes a \"butcher\" (#25)",themes:["masculinity and gender"]},
+{n:6,q:"Come, you spirits that tend on mortal thoughts, [[unsex]] me here",ref:"A1S5",who:"Lady Macbeth",g:"Lady Macbeth",method:"Imperative, calling on spirits",meaning:"Rejects womanhood to be cruel; witch-like to a Jacobean audience",themes:["masculinity and gender","supernatural","ambition"]},
+{n:7,q:"look like th' innocent flower, / But be the [[serpent]] under't",ref:"A1S5",who:"Lady Macbeth",g:"Lady Macbeth",method:"Contrasting imagery + biblical allusion (serpent in Eden)",meaning:"Hide evil behind innocence; links her to Satan",themes:["appearance vs reality","ambition"]},
+{n:8,q:"[[Vaulting]] ambition",ref:"A1S7",who:"Macbeth",g:"Macbeth",method:"Extended metaphor of horse-riding",meaning:"Ambition is his only motive; vaulting = jumping too high, then falling",themes:["ambition","fate vs free will"]},
+{n:9,q:"Given suck… [[dash'd]] the brains out",ref:"A1S7",who:"Lady Macbeth",g:"Lady Macbeth",method:"Violent imagery vs motherhood",meaning:"She'd kill her own baby; rejects her role as a woman",themes:["masculinity and gender","violence","ambition"],alt:{"dash'd":["dashed"]}},
+{n:10,q:"Is this a [[dagger]] which I see before me",ref:"A2S1",who:"Macbeth",g:"Macbeth",method:"Rhetorical question in a soliloquy",meaning:"Guilt breaks his mind before the murder; is it real or imagined?",themes:["guilt","supernatural","appearance vs reality"]},
+{n:11,q:"Macbeth does murder [[sleep]]",ref:"A2S2",who:"Macbeth",g:"Macbeth",method:"Metaphor + third person",meaning:"Sleep = innocence; foreshadows the sleepwalking",themes:["guilt","kingship and tyranny"]},
+{n:12,q:"Will all great [[Neptune's]] ocean wash this blood / Clean from my hand?",ref:"A2S2",who:"Macbeth",g:"Macbeth",method:"Classical allusion + hyperbole + rhetorical question",meaning:"Not even a whole ocean could wash away his guilt; contrasts with Lady Macbeth's \"a little water\" (#13)",themes:["guilt","kingship and tyranny"],alt:{"Neptune's":["Neptunes","Neptune"]}},
+{n:13,q:"A [[little]] water clears us of this deed",ref:"A2S2",who:"Lady Macbeth",g:"Lady Macbeth",method:"Understatement + dramatic irony",meaning:"She thinks guilt washes away easily; pairs with #21",themes:["guilt","appearance vs reality"]},
+{n:14,q:"O, full of [[scorpions]] is my mind, dear wife!",ref:"A3S2",who:"Macbeth",g:"Macbeth",method:"Animal imagery",meaning:"Constant, poisonous paranoia; pushes him to kill again",themes:["guilt","kingship and tyranny"]},
+{n:15,q:"I am in [[blood]] / Stepp'd in so far",ref:"A3S4",who:"Macbeth",g:"Macbeth",method:"Extended metaphor of a river of blood",meaning:"Past the point of no return; murder is now routine",themes:["violence","kingship and tyranny"]},
+{n:16,q:"[[security]] / Is mortals' chiefest enemy",ref:"A3S5",who:"Hecate",g:"Hecate",method:"Personification + superlative",meaning:"Security = overconfidence; foreshadows Act 5",themes:["supernatural","tragic hero"]},
+{n:17,q:"Something [[wicked]] this way comes",ref:"A4S1",who:"Second Witch",g:"The Witches",method:"Rhyming couplet + Witches judging Macbeth",meaning:"Even the Witches call him wicked; shows how far he has fallen",themes:["supernatural","tragic hero"]},
+{n:18,q:"none of [[woman born]] / Shall harm Macbeth",ref:"A4S1",who:"Apparition",g:"An Apparition",method:"Equivocation + dramatic irony",meaning:"Makes him feel untouchable, but Macduff was born by caesarean",themes:["fate vs free will","supernatural","appearance vs reality"]},
+{n:19,q:"[[Bleed]], bleed, poor country!",ref:"A4S3",who:"Macduff",g:"Macduff",method:"Repetition + personification",meaning:"Scotland is a wounded body under a tyrant",themes:["kingship and tyranny","violence"]},
+{n:20,q:"But I must also [[feel]] it as a man",ref:"A4S3",who:"Macduff",g:"Macduff",method:"Contrast + Macduff as a foil",meaning:"Real men grieve; shows up Macbeth's cold masculinity",themes:["masculinity and gender","violence"]},
+{n:21,q:"Out, damned [[spot]]! out, I say!",ref:"A5S1",who:"Lady Macbeth",g:"Lady Macbeth",method:"Exclamations + imperatives, in prose",meaning:"She can't command a stain; \"damned\" also hints her soul is damned; prose shows her mind has broken",themes:["guilt"]},
+{n:22,q:"She should have died [[hereafter]]",ref:"A5S5",who:"Macbeth",g:"Macbeth",method:"Short, flat statement + ambiguity",meaning:"Cold reaction to his wife's death; ambition has killed his feelings",themes:["tragic hero","relationships"]},
+{n:23,q:"[[Tomorrow]], and tomorrow, and tomorrow",ref:"A5S5",who:"Macbeth",g:"Macbeth",method:"Repetition (diacope) + polysyndeton",meaning:"Time drags on pointlessly; after his wife's death the crown he killed for feels worthless",themes:["ambition","tragic hero"]},
+{n:24,q:"[[Lay on]], Macduff",ref:"A5S8",who:"Macbeth",g:"Macbeth",method:"Imperative + short, blunt words",meaning:"He fights to the end; a flicker of the brave soldier from #2",themes:["tragic hero","masculinity and gender"]},
+{n:25,q:"this dead [[butcher]] and his [[fiend-like]] queen",ref:"FINAL",who:"Malcolm",g:"Malcolm",method:"Dehumanising metaphors",meaning:"How they are remembered: a murderer and a demon, not a king and queen",themes:["kingship and tyranny","masculinity and gender"]}
+];
+const CTX=[
+{name:"King James I",text:"Believed in witches (Daemonologie, 1597) and was descended from Banquo.",links:[1,4,6,17]},
+{name:"Divine right of kings",text:"God chose the king, so killing one is a sin.",links:[11,12,19,25]},
+{name:"Gunpowder Plot, 1605",text:"A plot to kill James; the plotters were linked with equivocation.",links:[4,18]},
+{name:"Jacobean women",text:"Expected to be gentle and obedient.",links:[5,6,9,25]},
+{name:"Tragic hero",text:"A fatal flaw (hamartia), here ambition.",links:[2,8,23,24]}
+];
+const THEMES=["ambition","guilt","supernatural","appearance vs reality","fate vs free will","tragic hero","kingship and tyranny","masculinity and gender","violence","relationships"];
+const CFG={key:"macbeth-recall-v2",slug:"macbeth",work:"Macbeth",workFull:"Shakespeare's Macbeth",author:"Shakespeare",
+  eyebrow:"Macbeth",title:"Macbeth",
+  unitWord:"Act",units:["Act 1","Act 2","Act 3","Act 4","Act 5"],unitsShort:["I","II","III","IV","V"],wholeLabel:"Whole play",unitQ:"Which act?",castWord:"Character",
+  lightDesc:"60 seconds. Who says it, and in which act?",lightTag:"Speaker & act",lightIntro:"Each card asks either <b>who says it</b> or <b>which act</b> it comes from.",
+  contextDesc:"Match Jacobean context to the quotations it supports.",
+  orderDesc:"Put five quotations in the order they appear.",orderText:"Tap the quotations in the order they appear in the play, earliest first.",orderWithinUnit:false,
+  stems:["How does Shakespeare present","Explore how Shakespeare presents ideas about","How far does Shakespeare use the play to explore"],
+  examQ:(s,t)=>`${s} ${t} in <i>Macbeth</i>?`,
+  themeName:{"fate vs free will":"fate and free will","appearance vs reality":"appearance and reality","tragic hero":"Macbeth as a tragic hero"},
+  placeholderExam:"Shakespeare uses … which suggests … A Jacobean audience would …"};
+const CAST=[["Macbeth",x=>x.who==="Macbeth"],["Lady Macbeth",x=>x.who==="Lady Macbeth"],["Witches & spirits",x=>["Witches","Third Witch","Second Witch","Hecate","Apparition"].includes(x.who)],["Macduff",x=>x.who==="Macduff"],["Banquo, Captain & Malcolm",x=>["Banquo","Captain","Malcolm"].includes(x.who)]];
+/* The Macbeth bank stores references as A1S1 … A5S8 or FINAL; expand them to the shared "Act · Scene" form. */
+const R=["","I","II","III","IV","V","VI","VII","VIII"];
+Q.forEach(x=>{if(x.ref==="FINAL"){x.u=5;x.ref="Final scene · V.final"}else{const m=x.ref.match(/A(\d)S(\d)/);x.u=+m[1];x.ref=`Act ${m[1]} · Sc. ${m[2]} · ${R[m[1]]}.${R[m[2]].toLowerCase()}`}});
+return {CFG,Q,CTX,THEMES,CAST};
+})();
+
+WORKS["christmas-carol"]=(()=>{
+/* ---------- DATA (A Christmas Carol; [[ ]] = underlined key word) ---------- */
+const CFG={key:"acc-recall-v2",slug:"christmas-carol",work:"A Christmas Carol",workFull:"Charles Dickens's A Christmas Carol",author:"Dickens",
+  unitWord:"Stave",units:["Stave 1","Stave 2","Stave 3","Stave 4","Stave 5"],unitsShort:["I","II","III","IV","V"],wholeLabel:"Whole novella",unitQ:"Which stave?",castWord:"Speaker",
+  lightDesc:"60 seconds. Who says it, and in which stave?",lightTag:"Speaker & stave",lightIntro:"Each card asks either <b>who says it</b> or <b>which stave</b> it comes from.",
+  orderDesc:"Put five quotations in the order they appear.",orderText:"Tap the quotations in the order they appear in the novella, earliest first.",orderWithinUnit:false,
+  stems:["How does Dickens present","Explore how Dickens presents ideas about","How far does Dickens use the novella to explore"],
+  examQ:(s,t)=>`${s} ${t} in <i>A Christmas Carol</i>?`,
+  themeName:{"poverty and responsibility":"poverty and social responsibility","greed and wealth":"greed and wealth","redemption":"Scrooge's redemption"},
+  placeholderExam:"Dickens uses … which suggests … A Victorian reader would …"};
+const Q=[
+{n:1,q:"Hard and sharp as [[flint]]",ref:"Stave 1 · describing Scrooge",u:1,who:"Narrator",g:"Narrator",method:"Simile",meaning:"Cold and hard; no one has ever struck a generous spark from him",themes:["greed and wealth","isolation"]},
+{n:2,q:"[[solitary]] as an oyster",ref:"Stave 1 · describing Scrooge",u:1,who:"Narrator",g:"Narrator",method:"Simile",meaning:"Shut off from others, but an oyster can hold a pearl: a hint he can be redeemed",themes:["isolation","redemption"]},
+{n:3,q:"Are there no [[prisons]]? And the Union [[workhouses]]?",ref:"Stave 1 · the charity collectors",u:1,who:"Scrooge",g:"Scrooge",method:"Rhetorical questions",meaning:"Dismissive: the poor aren't his problem. The Ghost throws these words back at him in Stave 3",themes:["poverty and responsibility","greed and wealth","Christmas spirit","redemption"]},
+{n:4,q:"[[decrease]] the surplus population",ref:"Stave 1 · the charity collectors",u:1,who:"Scrooge",g:"Scrooge",method:"Dehumanising economic language",meaning:"He treats the poor as a number to cut; meant to shock the reader",themes:["poverty and responsibility","greed and wealth","mortality"]},
+{n:5,q:"I wear the [[chain]] I forged in life",ref:"Stave 1 · Marley's visit",u:1,who:"Marley's Ghost",g:"Marley's Ghost",method:"Symbol (the chain) + metaphor (\"forged\")",meaning:"Makes greed feel tangible: every selfish act adds a link; a warning of Scrooge's fate",themes:["greed and wealth","mortality"]},
+{n:6,q:"[[Mankind]] was my business",ref:"Stave 1 · Marley's visit",u:1,who:"Marley's Ghost",g:"Marley's Ghost",method:"Abstract noun redefines \"business\"",meaning:"Our real purpose is caring for people, not profit; Dickens's moral message",themes:["poverty and responsibility","Christmas spirit"]},
+{n:7,q:"This boy is [[Ignorance]]. This girl is [[Want]]… most of all beware this boy",ref:"Stave 3 · under the Ghost's robe",u:3,who:"Ghost of Christmas Present",g:"Ghost of Christmas Present",method:"Personification / allegory + imperative \"beware\"",meaning:"Poverty and lack of education shown as children society created; ignorance is the bigger threat",themes:["poverty and responsibility"]},
+{n:8,q:"God bless us, [[every one]]!",ref:"Stave 3 · the Cratchits' dinner (and the last line)",u:3,who:"Tiny Tim",g:"Tiny Tim",method:"Exclamation + inclusive \"every one\" (speaks to the reader too)",meaning:"Christian compassion for all, rich and poor; Tim stands for the deserving poor",themes:["Christianity","Christmas spirit","poverty and responsibility"]},
+{n:9,q:"He lay, in the dark [[empty]] house",ref:"Stave 4 · the body on the bed",u:4,who:"Narrator",g:"Narrator",method:"Bleak, stripped-back description",meaning:"He dies alone with no one to mourn him; a life without love leaves nothing",themes:["mortality","isolation"]},
+{n:10,q:"as good a friend, as good a [[master]], and as good a man",ref:"Stave 5 · the ending",u:5,who:"Narrator",g:"Narrator",method:"Tricolon + repetition",meaning:"His transformation is complete in every part of his life",themes:["redemption","Christmas spirit"]}
+];
+const CTX=[
+{name:"Poor Law 1834 and Malthus",text:"The poor were sent to harsh workhouses, and Malthus argued population must be kept down.",links:[3,4,6]},
+{name:"Ragged schools",text:"Dickens visited a ragged school in 1843 and saw education as the cure for poverty and crime.",links:[7]},
+{name:"Dickens's childhood",text:"His father went to a debtors' prison and he worked in a blacking factory at 12.",links:[6,7,8]},
+{name:"Victorian Christmas",text:"Christmas was being revived as a Christian festival of family, charity and goodwill.",links:[8,10]},
+{name:"Industrial capitalism",text:"Employers profited from long hours and low pay with few protections for workers.",links:[1,10]}
+];
+const THEMES=["greed and wealth","poverty and responsibility","isolation","redemption","Christmas spirit","mortality","Christianity"];
+const CAST=["Scrooge","Narrator","Marley's Ghost","Ghost of Christmas Present","Tiny Tim"].map(w=>[w,x=>x.who===w]);
+Object.assign(CFG,{eyebrow:'A Christmas Carol',title:'Christmas Carol'});
+return {CFG,Q,CTX,THEMES,CAST};
+})();
+
+WORKS["inspector-calls"]=(()=>{
+/* ---------- DATA (An Inspector Calls; [[ ]] = underlined key word) ---------- */
+const CFG={key:"aic-recall-v1",slug:"inspector-calls",work:"An Inspector Calls",workFull:"J.B. Priestley's An Inspector Calls",author:"Priestley",
+  unitWord:"Act",units:["Act 1","Act 2","Act 3"],unitsShort:["I","II","III"],wholeLabel:"Whole play",unitQ:"Which act?",castWord:"Character",
+  lightDesc:"60 seconds. Who says it, and in which act?",lightTag:"Speaker & act",lightIntro:"Each card asks either <b>who says it</b> or <b>which act</b> it comes from.",
+  orderDesc:"Put five quotations in the order they appear.",orderText:"Tap the quotations in the order they appear in the play, earliest first.",orderWithinUnit:false,
+  stems:["How does Priestley present","Explore how Priestley presents ideas about","How far does Priestley use the play to explore"],
+  examQ:(s,t)=>`${s} ${t} in <i>An Inspector Calls</i>?`,
+  themeName:{"capitalism vs socialism":"capitalism and socialism","generations":"the older and younger generations"},
+  placeholderExam:"Priestley uses … which suggests … A 1945 audience would …"};
+const Q=[
+{n:1,q:"Don't be an [[ass]], Eric",ref:"Act 1 · the dinner",u:1,who:"Sheila",g:"Sheila",method:"Informal, childish insult",meaning:"Sheila starts immature and sheltered; sets up how much she changes later",themes:["generations","gender"]},
+{n:2,q:"a man has to make his own [[way]]",ref:"Act 1 · Birling's speech",u:1,who:"Mr Birling",g:"Mr Birling",method:"Generic \"a man\" + dramatic irony",meaning:"Selfish individualism; Priestley makes him wrong so we reject capitalism",themes:["capitalism vs socialism","responsibility"]},
+{n:3,q:"a man has to [[mind his own business]] and look after himself and his own",ref:"Act 1 · just before the doorbell",u:1,who:"Mr Birling",g:"Mr Birling",method:"Polysyndeton + dramatic irony (the Inspector rings straight after)",meaning:"Selfish, patriarchal capitalism; the Inspector arrives as if to answer him",themes:["capitalism vs socialism","responsibility","gender"]},
+{n:4,q:"I can't accept any [[responsibility]]",ref:"Act 1 · questioned",u:1,who:"Mr Birling",g:"Mr Birling",method:"Short, blunt declarative",meaning:"Denial; the older generation refuse to change, unlike Sheila and the Inspector",themes:["responsibility","generations"]},
+{n:5,q:"Why shouldn't they try for [[higher wages]]?",ref:"Act 1 · the strike",u:1,who:"Eric",g:"Eric",method:"Rhetorical question challenging his father",meaning:"Eric questions class and capitalism; first sign the young see things differently",themes:["class","capitalism vs socialism","generations"]},
+{n:6,q:"But these girls aren't [[cheap labour]] – they're people.",ref:"Act 1 · Sheila's story",u:1,who:"Sheila",g:"Sheila",method:"Dash marks a turn, from economic noun to \"people\"",meaning:"Early moral awakening; she humanises the working class",themes:["class","responsibility","capitalism vs socialism","gender"]},
+{n:7,q:"Girls of that [[class]]",ref:"Act 2 · Mrs Birling questioned",u:2,who:"Mrs Birling",g:"Mrs Birling",method:"Dismissive demonstrative \"that\"",meaning:"Snobbery and class prejudice; Priestley attacks the social hierarchy",themes:["class","gender","hypocrisy"]},
+{n:8,q:"I didn't feel about her as she [[felt]] about me",ref:"Act 2 · Gerald's confession",u:2,who:"Gerald",g:"Gerald",method:"Balanced, parallel confession",meaning:"Detachment; he used Eva for comfort, showing rich men's power over poor women",themes:["gender","class","guilt"]},
+{n:9,q:"I [[blame]] the young man who was the father",ref:"Act 2 · end of the act",u:2,who:"Mrs Birling",g:"Mrs Birling",method:"Dramatic irony",meaning:"She unknowingly condemns her own son; exposes her hypocrisy",themes:["responsibility","hypocrisy","generations"]},
+{n:10,q:"it wasn't I who had her turned out of her [[employment]] – which probably began it all",ref:"Act 2 · end of the act",u:2,who:"Mrs Birling",g:"Mrs Birling",method:"Shifting blame + the dash",meaning:"Denial; she pushes responsibility onto her husband and shows class arrogance",themes:["responsibility","class","hypocrisy"]},
+{n:11,q:"I was in that state when a chap easily turns [[nasty]]",ref:"Act 3 · Eric's confession",u:3,who:"Eric",g:"Eric",method:"Euphemism + distancing \"a chap\"",meaning:"He admits forcing himself on Eva but hides behind drink; abuse of class and male power",themes:["gender","guilt","class"]},
+{n:12,q:"You're not the kind of [[father]] a chap could go to when he's in trouble",ref:"Act 3 · Eric v Birling",u:3,who:"Eric",g:"Eric",method:"Direct accusation",meaning:"The father's authority collapses; the older generation have failed the young",themes:["generations","responsibility"]},
+{n:13,q:"millions and millions and millions of Eva [[Smiths]] and John Smiths",ref:"Act 3 · final speech",u:3,who:"The Inspector",g:"The Inspector",method:"Repetition + common surname as a symbol",meaning:"Eva stands for the whole working class; the lesson is universal",themes:["class","responsibility","capitalism vs socialism"]},
+{n:14,q:"We don't live alone. We are [[members of one body]]. We are responsible for each other.",ref:"Act 3 · final speech",u:3,who:"The Inspector",g:"The Inspector",method:"Body metaphor + inclusive \"we\"",meaning:"Priestley's socialist message: society is connected, so all are responsible",themes:["responsibility","capitalism vs socialism"]},
+{n:15,q:"if men will not learn that lesson, then they will be taught it in [[fire and blood and anguish]]",ref:"Act 3 · final speech",u:3,who:"The Inspector",g:"The Inspector",method:"Polysyndeton + apocalyptic, biblical imagery",meaning:"Warns of the World Wars; a 1945 audience knows it came true",themes:["responsibility","capitalism vs socialism"]},
+{n:16,q:"We [[did her in]] all right",ref:"Act 3 · after the Inspector leaves",u:3,who:"Eric",g:"Eric",method:"Blunt, colloquial confession; collective \"we\"",meaning:"Accepts shared guilt; a key moment of moral awakening",themes:["guilt","responsibility","generations"]},
+{n:17,q:"the fact remains that I [[did]] what I did",ref:"Act 3 · after the Inspector leaves",u:3,who:"Eric",g:"Eric",method:"Repetition of \"did\"; plain, honest statement",meaning:"Eric fully accepts responsibility, unlike his parents; aligned with Priestley",themes:["responsibility","guilt","generations"]},
+{n:18,q:"you're [[pretending]] everything's just as it was before",ref:"Act 3 · the family argue",u:3,who:"Sheila",g:"Sheila",method:"Accusing second person; verb \"pretending\"",meaning:"Her beliefs have changed completely; she calls out her parents' denial",themes:["generations","responsibility","hypocrisy"]},
+{n:19,q:"Everything's all [[right]] now, Sheila.",ref:"Act 3 · offers the ring back",u:3,who:"Gerald",g:"Gerald",method:"Reassuring, complacent tone",meaning:"He tries to smooth over responsibility; upper-class complacency",themes:["hypocrisy","responsibility","class"]}
+];
+const CTX=[
+{name:"Priestley's socialism",text:"Written in 1945, when Labour won a landslide and began building the welfare state.",links:[6,13,14,15]},
+{name:"1912 setting",text:"Set before the Titanic and WW1, so a 1945 audience knows Birling is wrong.",links:[2,3,4,15]},
+{name:"Class system",text:"Edwardian Britain had a rigid class hierarchy; workers had few rights or welfare.",links:[5,6,7,10,13]},
+{name:"Women in 1912",text:"Women couldn't vote; working-class women were exploited by men with money and power.",links:[1,7,8,11]},
+{name:"Generations",text:"Priestley hoped the young would build a fairer society after two world wars.",links:[1,5,12,17,18]}
+];
+const THEMES=["responsibility","capitalism vs socialism","class","generations","gender","guilt","hypocrisy"];
+const CAST=["Mr Birling","Mrs Birling","Sheila","Eric","Gerald","The Inspector"].map(w=>[w,x=>x.who===w]);
+Object.assign(CFG,{eyebrow:'An Inspector Calls',title:'Inspector Calls'});
+return {CFG,Q,CTX,THEMES,CAST};
+})();
+
+WORKS["power-and-conflict"]=(()=>{
+/* ---------- DATA (Power & Conflict: Ozymandias + Remains; [[ ]] = underlined key word) ---------- */
+const CFG={key:"pc-recall-v1",slug:"power-conflict",work:"Power & Conflict",workFull:"the AQA Power and Conflict poems Ozymandias (Shelley) and Remains (Armitage)",author:"The poet",
+  unitWord:"Poem",units:["Ozymandias","Remains"],unitsShort:["Ozymandias","Remains"],wholeLabel:"Both poems",unitQ:"Which poem?",castWord:"Speaker",
+  lightDesc:"60 seconds. Which poem, and who's speaking?",lightTag:"Poem & speaker",lightIntro:"Each card asks either <b>who is speaking</b> or <b>which poem</b> it comes from.",
+  orderDesc:"Put a poem's quotations in the order they appear.",orderText:"Tap the quotations in the order they appear in the poem, earliest first.",orderWithinUnit:true,
+  stems:["Compare how poets present","Compare the ways poets present ideas about","Compare how poets explore"],
+  examQ:(s,t)=>`${s} ${t} in ‘Ozymandias’ and ‘Remains’.`,
+  themeName:{"nature and time":"the power of nature and time","effects of conflict":"the effects of conflict","power of humans":"human power"},
+  placeholderExam:"Shelley uses … whereas Armitage …"};
+const Q=[
+{n:1,q:"[[sneer]] of cold command",ref:"Ozymandias · the statue's face",u:1,who:"The traveller",g:"The traveller",method:"Sibilance + harsh \"c\" sounds",meaning:"The sculptor captured the tyrant's arrogance and cruelty in stone",themes:["power of humans","pride"]},
+{n:2,q:"Look on my [[works]], ye Mighty, and despair!",ref:"Ozymandias · the inscription",u:1,who:"Ozymandias (inscription)",g:"Ozymandias (inscription)",method:"Imperative + exclamation",meaning:"A boastful command; ironic, as his works now lie in ruins",themes:["pride","power of humans"]},
+{n:3,q:"Nothing beside [[remains]]",ref:"Ozymandias · after the inscription",u:1,who:"The traveller",g:"The traveller",method:"Short, blunt statement straight after the boast",meaning:"Time has destroyed his empire; nature and time beat human power",themes:["nature and time","power of humans"]},
+{n:4,q:"that colossal [[Wreck]], boundless and bare",ref:"Ozymandias · the ending",u:1,who:"The traveller",g:"The traveller",method:"Contrast: huge yet ruined + alliteration",meaning:"Greatness reduced to rubble; pride brought low",themes:["nature and time","pride"]},
+{n:5,q:"The lone and level [[sands]] stretch far away",ref:"Ozymandias · last line",u:1,who:"The traveller",g:"The traveller",method:"Alliteration + vast, empty imagery",meaning:"The desert outlasts the tyrant; human power is tiny against time",themes:["nature and time","power of humans"]},
+{n:6,q:"[[probably]] armed, possibly not",ref:"Remains · stanza 1",u:2,who:"The soldier",g:"The soldier",method:"Caesura + uncertain adverbs",meaning:"He never knows if the looter was a threat; that doubt is the root of his guilt",themes:["guilt","effects of conflict"]},
+{n:7,q:"sort of [[inside out]]",ref:"Remains · stanza 3",u:2,who:"The soldier",g:"The soldier",method:"Casual, colloquial language",meaning:"The offhand tone shows how war numbs and brutalises soldiers",themes:["violence","effects of conflict"]},
+{n:8,q:"one of my mates goes by / and [[tosses]] his guts back into his body",ref:"Remains · stanza 3",u:2,who:"The soldier",g:"The soldier",method:"Casual verb \"tosses\" + brutal, physical noun \"guts\"",meaning:"Gruesome violence treated as routine; shows how numb and brutalised soldiers become",themes:["violence","effects of conflict"]},
+{n:9,q:"the drink and the drugs won't [[flush]] him out",ref:"Remains · stanza 6",u:2,who:"The soldier",g:"The soldier",method:"Polysyndeton + alliteration",meaning:"He tries to escape the memory and fails; \"flush\" suggests he feels contaminated",themes:["memory","guilt","effects of conflict"]},
+{n:10,q:"he's here in my [[head]] when I close my eyes",ref:"Remains · stanza 6",u:2,who:"The soldier",g:"The soldier",method:"Present tense + internal monologue",meaning:"The memory invades his mind; it has power over him now",themes:["memory","effects of conflict","guilt"]},
+{n:11,q:"his bloody life in my [[bloody hands]]",ref:"Remains · last line",u:2,who:"The soldier",g:"The soldier",method:"Pun on \"bloody\" + echo of Macbeth",meaning:"Literal blood and raw anger; guilt he can't wash off, like Lady Macbeth",themes:["guilt","memory","violence"]}
+];
+const CTX=[
+{name:"Shelley and the Romantics",text:"A Romantic poet (1818) who valued nature's power and hated tyranny and monarchy.",links:[1,2,3,5]},
+{name:"Rameses II",text:"Ozymandias is the Greek name for the pharaoh Rameses II, a powerful ancient ruler.",links:[1,2,4]},
+{name:"The Not Dead",text:"Armitage wrote Remains for a documentary about soldiers, based on a veteran's account of Iraq.",links:[6,7,8,9]},
+{name:"PTSD",text:"Post-traumatic stress disorder: flashbacks, nightmares and guilt long after the event.",links:[9,10,11]},
+{name:"Link to Macbeth",text:"\"Bloody hands\" echoes Lady Macbeth's guilt (\"Out, damned spot!\").",links:[11]}
+];
+const THEMES=["power of humans","pride","nature and time","guilt","memory","effects of conflict","violence"];
+const CAST=["The traveller","Ozymandias (inscription)","The soldier"].map(w=>[w,x=>x.who===w]);
+Object.assign(CFG,{eyebrow:'Ozymandias & Remains',title:'Poetry'});
+return {CFG,Q,CTX,THEMES,CAST};
+})();
+
+/* ---------- ENGINE (shared by every text) ---------- */
+function boot({CFG,Q,CTX,THEMES,CAST}){
+let dead=false;
+const GROUPS=[...new Set(Q.map(x=>x.g))];
+const byN=n=>Q[n-1];
+/* ---------- STORAGE (per-browser progress) ---------- */
+const KEY=CFG.key;
+const DAY=864e5, INTERVAL=[0,0,1,3,7,16];
+function blank(){return{cards:Object.fromEntries(Q.map(x=>[x.n,{box:0,due:0,right:0,wrong:0}])),streak:0,last:"",best:{}}}
+let S=blank();
+try{const raw=localStorage.getItem(KEY); if(raw){const p=JSON.parse(raw); S={...blank(),...p,cards:{...blank().cards,...(p.cards||{})}}}}catch(e){}
+function save(){S.updated=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}pushSync()}
+
+/* ---------- LOCAL ONLY: progress saved in this browser; exports download directly ---------- */
+const CAP={sample:null,downloads:{save:async({filename,data})=>{const u=URL.createObjectURL(new Blob([data],{type:"text/plain;charset=utf-8"}));const a=document.createElement("a");a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}}};
+function setSync(){}
+function pushSync(){}
+
+function aiBox(){}
+async function exportFile(kind){
+  const cell=s=>'"'+String(s).replace(/"/g,'""')+'"';let name,data;
+  if(kind==="deck"){name=CFG.slug+"-quote-flashcards.csv";data=Q.map(x=>[cell(plain(x.q)),cell(`#${x.n} ${x.who}, ${refTxt(x.ref)}<br>Method: ${x.method}<br>Meaning: ${x.meaning}<br>Themes: ${x.themes.join(", ")}`)].join(",")).join("\n")}
+  else{name=CFG.slug+"-weak-quotes.txt";const w=[...Q].sort((a,b)=>weight(b.n)-weight(a.n)).slice(0,8);
+    data=CFG.work+": my 8 weakest quotations\n\n"+w.map(x=>{const c=S.cards[x.n];return`#${x.n} "${plain(x.q)}"\n   ${x.who}, ${refTxt(x.ref)} | level ${c.box}/5 | ${c.right} right, ${c.wrong} wrong\n   Method: ${x.method}\n   Meaning: ${x.meaning}`}).join("\n\n")+"\n"}
+  const msg=document.getElementById("dlmsg");
+  try{await CAP.downloads.save({filename:name,data});if(msg)msg.textContent="Saved "+name}catch(e){if(msg)msg.textContent=e&&e.code==="cancelled"?"Save cancelled.":"Couldn't save the file. Try again."}
+}
+function dayStr(d=new Date()){return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+function studied(){const t=dayStr(); if(S.last===t)return; const y=dayStr(new Date(Date.now()-DAY)); S.streak=(S.last===y?S.streak:0)+1; S.last=t}
+function hit(n,ok){const c=S.cards[n]; ok?c.right++:c.wrong++; studied(); save()}
+function isDue(n){const c=S.cards[n];return c.box===0||c.due<=Date.now()}
+
+/* ---------- FOCUS: filter by character, theme, act ---------- */
+let FOCUS={who:"all",theme:"all",act:"all"};
+try{const f=JSON.parse(localStorage.getItem(CFG.key+"-focus")||"null");if(f)FOCUS={...FOCUS,...f}}catch(e){}
+function inFocus(x){
+  if(FOCUS.who!=="all"){const c=CAST.find(c=>c[0]===FOCUS.who);if(c&&!c[1](x))return false}
+  if(FOCUS.theme!=="all"&&!x.themes.includes(FOCUS.theme))return false;
+  if(FOCUS.act!=="all"&&x.u!==+FOCUS.act)return false;
+  return true}
+const focusOn=()=>FOCUS.who!=="all"||FOCUS.theme!=="all"||FOCUS.act!=="all";
+function pool(min=1){const p=Q.filter(inFocus).map(x=>x.n);return p.length>=min?p:Q.map(x=>x.n)}
+function focusBar(){
+  const n=Q.filter(inFocus).length, opt=(v,l,cur)=>`<option value="${v}" ${String(cur)===String(v)?"selected":""}>${l}</option>`;
+  const cnt=f=>Q.filter(x=>{const o=FOCUS;FOCUS={...o,...f};const r=inFocus(x);FOCUS=o;return r}).length;
+  return `<div class="focus" role="group" aria-label="Choose which quotations to revise">
+   <div><label class="lbl" for="fwho">${CFG.castWord}</label><select id="fwho">${opt("all","Everyone",FOCUS.who)}${CAST.map(c=>opt(c[0],`${c[0]} (${cnt({who:c[0]})})`,FOCUS.who)).join("")}</select></div>
+   <div><label class="lbl" for="ftheme">Theme</label><select id="ftheme">${opt("all","All themes",FOCUS.theme)}${THEMES.map(t=>opt(t,`${t} (${cnt({theme:t})})`,FOCUS.theme)).join("")}</select></div>
+   <div><label class="lbl" for="fact">${CFG.unitWord}</label><select id="fact">${opt("all",CFG.wholeLabel,FOCUS.act)}${CFG.units.map((l,i)=>[l,i+1]).filter(([l,a])=>cnt({act:a})>0||String(FOCUS.act)===String(a)).map(([l,a])=>opt(a,`${l} (${cnt({act:a})})`,FOCUS.act)).join("")}</select></div>
+   <div class="fcount"><b>${n}</b>${n===1?"quote":"quotes"} in focus${focusOn()?`<button id="fclear">Clear filters</button>`:""}</div></div>`}
+function wireFocus(rerender){
+  const set=(k,v)=>{FOCUS[k]=v;try{localStorage.setItem(CFG.key+"-focus",JSON.stringify(FOCUS))}catch(e){}renderHeader();const y=window.scrollY;rerender();window.scrollTo(0,y)};
+  const w=document.getElementById("fwho");if(!w)return;
+  w.onchange=e=>set("who",e.target.value);
+  document.getElementById("ftheme").onchange=e=>set("theme",e.target.value);
+  document.getElementById("fact").onchange=e=>set("act",e.target.value);
+  const c=document.getElementById("fclear");if(c)c.onclick=()=>{FOCUS={who:"all",theme:"all",act:"all"};set("who","all")};
+}
+function focusNote(){if(!focusOn())return"";const n=Q.filter(inFocus).length;return`<span class="mono">Focus: ${[FOCUS.who!=="all"?FOCUS.who:"",FOCUS.theme!=="all"?FOCUS.theme:"",FOCUS.act!=="all"?CFG.units[FOCUS.act-1]:""].filter(Boolean).map(esc).join(" · ")} (${n})</span>`}
+
+/* ---------- HELPERS ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const plain=q=>q.replace(/\[\[|\]\]/g,"");
+const qHTML=q=>esc(q).replace(/\[\[(.+?)\]\]/g,"<u>$1</u>");
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const R=["","I","II","III","IV","V","VI","VII","VIII"];
+function refTxt(ref){return ref}
+const actOf=x=>x.u;
+const whoLine=x=>`<span class="who"><b>${esc(x.who)}</b> · ${refTxt(x.ref)}</span>`;
+function weight(n){const c=S.cards[n];return (c.wrong+1)/(c.right+c.wrong+2)+(5-c.box)*0.12+(isDue(n)?0.3:0)}
+function pickWeighted(pool,k){pool=[...pool];const out=[];while(out.length<k&&pool.length){const tot=pool.reduce((s,n)=>s+weight(n),0);let r=Math.random()*tot,i=0;for(;i<pool.length-1;i++){r-=weight(pool[i]);if(r<=0)break}out.push(pool.splice(i,1)[0])}return out}
+const norm=w=>w.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z]/g,"");
+const tokens=s=>s.replace(/[—…\/]/g," ").split(/\s+/).filter(t=>norm(t));
+function lcsMatch(target,typed){const a=target.map(norm),b=typed.map(norm),m=a.length,n=b.length;const d=Array.from({length:m+1},()=>new Array(n+1).fill(0));
+  for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)d[i][j]=close(a[i],b[j])?d[i+1][j+1]+1:Math.max(d[i+1][j],d[i][j+1]);
+  const hits=new Array(m).fill(false);let i=0,j=0;while(i<m&&j<n){if(close(a[i],b[j])){hits[i]=true;i++;j++}else if(d[i+1][j]>=d[i][j+1])i++;else j++}return hits}
+function lev(a,b){const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return d[b.length]}
+function close(a,b){if(a===b)return true;if(a.length>=5&&b.length>=4)return lev(a,b)<=1;return false}
+function scoreBadge(p){const c=p>=.9?"good":p>=.6?"mid":"low";return`<span class="score ${c}">${Math.round(p*100)}% recalled</span>`}
+const STOP=new Set("the and that this with from into then them they their there what when which while about after again also because been before being both but can could does doing each every have having here him his her how its just more most much must not now only other over same she should some such than too very was were what who whom why will would your shows show used uses makes make".split(" "));
+function keywords(text){return [...new Set(tokens(text).map(norm).filter(w=>w.length>3&&!STOP.has(w)))]}
+function stemHit(w,typedSet){const s=w.slice(0,5);for(const t of typedSet){if(t.slice(0,5)===s)return true}return false}
+
+/* ---------- HEADER ---------- */
+function renderHeader(){
+  const secure=Q.filter(x=>S.cards[x.n].box>=4).length, due=Q.filter(x=>isDue(x.n)).length;
+  $("#stats").innerHTML=`<div class="stat"><b>${secure}<small style="font-size:16px">/${Q.length}</small></b><span>Secure</span></div><div class="stat"><b>${due}</b><span>Due now</span></div><div class="stat"><b>${S.streak||0}</b><span>Day streak</span></div>`;
+  $("#candles").innerHTML=Q.map(x=>{const c=S.cards[x.n];return`<div class="candle ${isDue(x.n)?"due":""} ${inFocus(x)?"":"off"}" title="#${x.n} · ${esc(plain(x.q))} · level ${c.box}/5"><i style="height:${c.box/5*100}%"></i></div>`}).join("");
+  $("#candles").setAttribute("aria-label",`${secure} of ${Q.length} quotations secure, ${due} due for review`);
+}
+
+/* ---------- ROUTER ---------- */
+let view="home", timer=null;
+function go(v,...args){if(dead)return;clearInterval(timer);view=v;renderHeader();VIEWS[v](...args);window.scrollTo({top:0});}
+window.go=go;
+const backBtn=`<button class="back" onclick="go('home')">← All modes</button>`;
+
+const MODES=[
+ ["gap","Gap Fill","The underlined key word is missing. Type it in.","Exact wording"],
+ ["lightning","Lightning Round",CFG.lightDesc,CFG.lightTag],
+ ["theme","Theme Hunt","Given a theme, find every quotation that fits.","Themes"],
+ ["context","Context Links",CFG.contextDesc||"Match the context to the quotations it supports.","AO3 context"],
+ ["order","Play Order",CFG.orderDesc,"Chronology"],
+ ["exam","Exam Plan","Pick three quotations for an essay question, then analyse one.","Essay planning"],
+];
+const VIEWS={};
+VIEWS.home=()=>{
+  const due=Q.filter(x=>isDue(x.n)&&inFocus(x)).length;
+  $("#app").innerHTML=`<div class="wrap" style="gap:16px">
+    ${focusBar()}
+    <section class="today">
+      <div><div class="eyebrow" style="color:inherit;opacity:.7">Start here · spaced repetition</div>
+      <h2>Daily Recall</h2>
+      <p>${due?`${due} quotation${due>1?"s are":" is"} due. You type the answer first, then check and rate yourself.`:"Nothing is due. Run an extra round on your weakest quotations."}</p></div>
+      <button class="btn primary" onclick="go('recall')">${due?"Start round":"Extra practice"}</button>
+    </section>
+    <div class="modes">${MODES.map(([id,t,d,s])=>`<button class="mode" onclick="go('${id}')"><span class="mono">${s}</span><h3>${t}</h3><p>${d}</p></button>`).join("")}
+      <button class="mode" onclick="go('bank')" style="grid-column:1/-1"><span class="mono">Reference · cover and test</span><h3>Quote Bank</h3><p>All ${Q.length} with method, meaning and themes. Hide one side and test yourself.</p></button>
+    </div>
+    <p class="why"><b>Filters.</b> Daily Recall, Gap Fill, Lightning Round, Play Order and Exam Plan only use quotations that match your ${CFG.castWord.toLowerCase()}, theme and ${CFG.unitWord.toLowerCase()} choices. Theme Hunt and Context Links always use the whole text, because spotting what doesn't fit is part of the test.</p>
+    <p class="why"><b>Why it works.</b> Every mode makes you produce the answer before you see it, which builds memory far better than rereading. Daily Recall brings back what you forget soon and spaces out what you know, so quotes you rate <b>Forgot</b> return later in the same round, and secure ones wait up to 16 days. Every mode feeds the weakest quotations to you more often. Progress saves in this browser. </p>
+  </div>`;
+  wireFocus(VIEWS.home);
+};
+
+/* ---------- DAILY RECALL ---------- */
+let RS=null;
+VIEWS.recall=()=>{
+  let due=Q.filter(x=>isDue(x.n)&&inFocus(x)).map(x=>x.n);
+  due.sort((a,b)=>S.cards[a].box-S.cards[b].box||Math.random()-.5);
+  let queue=due.slice(0,10);
+  if(!queue.length) queue=pickWeighted(pool(),8);
+  RS={queue,i:0,rep:{},res:{1:[],2:[],3:[]},total:queue.length};
+  nextRecall();
+};
+function cardType(n){const b=S.cards[n].box;const opts=b<=1?["finish","unpack"]:b<=3?["finish","name","unpack"]:["name","unpack"];return opts[Math.random()*opts.length|0]}
+function nextRecall(){
+  if(RS.i>=RS.queue.length)return recallDone();
+  const n=RS.queue[RS.i], x=byN(n), type=cardType(n);
+  RS.cur={n,type,themes:new Set()};
+  const toks=tokens(plain(x.q)); const k=Math.max(1,Math.min(toks.length-2,Math.ceil(toks.length*.4)));
+  RS.cur.k=k;
+  let prompt="",input="";
+  if(type==="finish"){
+    prompt=`<div class="kind">Finish the line</div><p class="quote">“${esc(toks.slice(0,k).join(" "))} …”</p>${whoLine(x)}`;
+    input=`<div><label class="lbl" for="ans">Type the rest from memory</label><textarea id="ans" rows="2" placeholder="…"></textarea></div>`;
+  }else if(type==="name"){
+    prompt=`<div class="kind">Name the quotation</div><dl class="cue"><dt>Who</dt><dd>${esc(x.who)} · ${refTxt(x.ref)}</dd><dt>Method</dt><dd>${esc(x.method)}</dd><dt>Meaning</dt><dd>${esc(x.meaning)}</dd></dl>`;
+    input=`<div><label class="lbl" for="ans">Type the quotation word for word</label><textarea id="ans" rows="2"></textarea></div>`;
+  }else{
+    prompt=`<div class="kind">Unpack it</div><p class="quote">“${qHTML(x.q)}”</p>${whoLine(x)}`;
+    input=`<div><label class="lbl" for="ans">Method and meaning, in your own words</label><textarea id="ans" rows="3" placeholder="${CFG.author} uses … to show …"></textarea></div>
+      <div><span class="lbl">Which themes does it fit?</span><div class="chips" id="tchips">${THEMES.map(t=>`<button class="chip" aria-pressed="false" data-t="${t}">${t}</button>`).join("")}</div></div>`;
+  }
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px">
+    <div class="bar">${backBtn}${focusNote()}<span class="mono">Card ${Math.min(RS.i+1,RS.queue.length)} of ${RS.queue.length} · #${n}</span></div>
+    <div class="progress"><i style="width:${RS.i/RS.queue.length*100}%"></i></div>
+    <section class="card">${prompt}${input}
+      <div class="row end"><span class="mono" style="margin-right:auto">Enter to check</span><button class="btn primary" id="check">Check</button></div>
+      <div id="reveal"></div>
+    </section></div>`;
+  const ans=$("#ans"); ans.focus();
+  ans.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();revealRecall()}});
+  $("#check").onclick=revealRecall;
+  document.querySelectorAll("#tchips .chip").forEach(c=>c.onclick=()=>{const on=c.getAttribute("aria-pressed")!=="true";c.setAttribute("aria-pressed",on);on?RS.cur.themes.add(c.dataset.t):RS.cur.themes.delete(c.dataset.t)});
+}
+function revealRecall(){
+  if(RS.cur.revealed)return; RS.cur.revealed=true;
+  const {n,type,k}=RS.cur, x=byN(n), typed=$("#ans").value; $("#ans").readOnly=true; $("#check").hidden=true;
+  let html="", p=0;
+  if(type==="finish"||type==="name"){
+    const all=tokens(plain(x.q)), target=type==="finish"?all.slice(k):all;
+    const hits=lcsMatch(target,tokens(typed)); p=hits.filter(Boolean).length/target.length;
+    const lead=type==="finish"?`<span>${esc(all.slice(0,k).join(" "))} </span>`:"";
+    html+=`<div class="row">${scoreBadge(p)}<span class="mono">green = you had it · red = missed</span></div>
+      <p class="quote diff">“${lead}${target.map((w,i)=>`<span class="${hits[i]?"hit":"gap"}">${esc(w)}</span>`).join(" ")}”</p>`;
+    if(type==="finish")html+=`<dl class="notes"><dt>Method</dt><dd>${esc(x.method)}</dd><dt>Meaning</dt><dd>${esc(x.meaning)}</dd><dt>Themes</dt><dd>${esc(x.themes.join(", "))}</dd></dl>`;
+    else html+=whoLine(x);
+  }else{
+    const kws=keywords(x.method+" "+x.meaning), typedSet=new Set(tokens(typed).map(norm));
+    const kwHit=kws.filter(w=>stemHit(w,typedSet)).length;
+    const right=new Set(x.themes), chosen=RS.cur.themes;
+    const tOk=[...chosen].filter(t=>right.has(t)).length, tWrong=chosen.size-tOk;
+    const tScore=Math.max(0,(tOk-tWrong*.5)/right.size);
+    p=kws.length?(kwHit/kws.length)*.6+tScore*.4:tScore;
+    document.querySelectorAll("#tchips .chip").forEach(c=>{const t=c.dataset.t,on=chosen.has(t);c.disabled=true;c.className="chip"+(right.has(t)?(on?" ok":" miss"):(on?" wrong":""));c.setAttribute("aria-pressed","false")});
+    const mark=s=>esc(s).split(/(\s+)/).map(w=>{const nw=norm(w);return nw.length>3&&!STOP.has(nw)&&stemHit(nw,typedSet)?`<span class="hit">${w}</span>`:w}).join("");
+    html+=`<div class="row"><span class="score ${p>=.7?"good":p>=.4?"mid":"low"}">${kwHit}/${kws.length} key words · ${tOk}/${right.size} themes${tWrong?` · ${tWrong} extra`:""}</span><span class="mono">dashed chip = theme you missed</span></div>
+      <dl class="notes kw"><dt>Method</dt><dd>${mark(x.method)}</dd><dt>Meaning</dt><dd>${mark(x.meaning)}</dd></dl>`;
+  }
+  if(type==="unpack")html+=`<div id="ai"></div>`;
+  const ctx=CTX.filter(c=>c.links.includes(n));
+  if(ctx.length)html+=`<div class="ctx"><span class="eyebrow">Context link</span><br>${ctx.map(c=>`<b>${esc(c.name)}:</b> ${esc(c.text)}`).join("<br>")}</div>`;
+  const sug=p>=.85?3:p>=.5?2:1;
+  html+=`<div><span class="lbl">How did you do? (keys 1 · 2 · 3)</span><div class="grades">
+    <button class="grade g1 ${sug===1?"sugg":""}" data-g="1"><b>Forgot</b><small>back this round</small></button>
+    <button class="grade g2 ${sug===2?"sugg":""}" data-g="2"><b>Shaky</b><small>tomorrow</small></button>
+    <button class="grade g3 ${sug===3?"sugg":""}" data-g="3"><b>Got it</b><small>${INTERVAL[Math.min(5,S.cards[n].box+1)]||1} day${(INTERVAL[Math.min(5,S.cards[n].box+1)]||1)>1?"s":""}</small></button></div></div>`;
+  const r=$("#reveal"); r.className="answer"; r.innerHTML=html;
+  if(type==="unpack")aiBox("#ai",{x,answer:()=>typed,task:"Explain the method and meaning of this quotation."});
+  r.querySelectorAll(".grade").forEach(b=>b.onclick=()=>gradeRecall(+b.dataset.g));
+  r.querySelector(".grade.sugg").focus();
+}
+function gradeRecall(g){
+  const n=RS.cur.n,c=S.cards[n];
+  if(g===1){c.box=1;c.due=0;c.wrong++;RS.rep[n]=(RS.rep[n]||0)+1;if(RS.rep[n]<=2)RS.queue.splice(Math.min(RS.queue.length,RS.i+4),0,n)}
+  else if(g===2){c.box=Math.max(1,c.box);c.due=Date.now()+DAY*.9;c.right++}
+  else{c.box=Math.min(5,c.box+1);c.due=Date.now()+Math.max(1,INTERVAL[c.box])*DAY*.95;c.right++}
+  if(!RS.res[g].includes(n))RS.res[g].push(n);
+  studied();save();RS.i++;renderHeader();nextRecall();
+}
+function recallDone(){
+  const f=RS.res[1];
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}</div>
+   <section class="card"><div class="kind">Round complete</div>
+    <div class="row" style="gap:28px"><div><div class="big">${RS.res[3].length}</div><span class="mono">Got it</span></div><div><div class="big">${RS.res[2].length}</div><span class="mono">Shaky</span></div><div><div class="big">${f.length}</div><span class="mono">Forgot at least once</span></div></div>
+    ${f.length?`<div><span class="lbl">Say these aloud three times now</span><ul class="list">${f.map(n=>`<li><span class="quote sm">“${qHTML(byN(n).q)}”</span><br>${whoLine(byN(n))}</li>`).join("")}</ul></div>`:""}
+    <div class="row"><button class="btn primary" onclick="go('recall')">Another round</button><button class="btn" onclick="go('gap')">Try Gap Fill</button></div>
+   </section></div>`;
+}
+
+/* ---------- GAP FILL ---------- */
+let GS=null;
+const LAST_GAP={};let LAST_ROUND=[];
+VIEWS.gap=()=>{const p=pool();let list=shuffle(pickWeighted(p,8));
+  if(p.length>1){for(let t=0;t<4&&list.length>1&&list.join()===LAST_ROUND.join();t++)list=shuffle(list);
+    if(list[0]===LAST_ROUND[0])list.push(list.shift())}
+  LAST_ROUND=list;GS={list,i:0,score:0,miss:[]};gapCard()};
+const GAP_SKIP=new Set("a an the is of in to and as at i o my me but be so us this that it his her he she shall should does which will thy thee th".split(" "));
+function makeGaps(x){
+  const parts=plain(x.q).split(/(\s+|—|…|\/)/), keys=new Set([...x.q.matchAll(/\[\[(.+?)\]\]/g)].flatMap(m=>m[1].split(/\s+/)).map(norm));
+  const RX=/^([^A-Za-z]*)([A-Za-z](?:[A-Za-z'’-]*[A-Za-z])?)([^A-Za-z]*)$/;
+  let idx=[],all=[];parts.forEach((p,i)=>{const m=p.match(RX);if(!m)return;all.push(i);const w=norm(m[2]);if(w.length>=3&&!GAP_SKIP.has(w))idx.push(i)});
+  if(!idx.length)idx=all;
+  const max=all.length<=4?1:all.length<=9?2:3, k=Math.min(idx.length,1+(Math.random()*max|0));
+  let pick=shuffle(idx).slice(0,k);
+  const keyIdx=idx.filter(i=>keys.has(norm(parts[i].match(RX)[2])));
+  if(keyIdx.length&&Math.random()<.5&&!pick.some(i=>keyIdx.includes(i)))pick[0]=keyIdx[Math.random()*keyIdx.length|0];
+  pick=[...new Set(pick)].sort((a,b)=>a-b);
+  return {parts,pick,RX,ans:pick.map(i=>parts[i].match(RX)[2])};
+}
+function gapCard(){
+  if(GS.i>=GS.list.length)return endScreen("Gap Fill",GS.score,GS.list.length,GS.miss,"gap");
+  const x=byN(GS.list[GS.i]);let G=makeGaps(x);
+  for(let t=0;t<8&&G.pick.join()===LAST_GAP[x.n];t++)G=makeGaps(x);
+  LAST_GAP[x.n]=G.pick.join(); GS.g=G; let bi=0;
+  const body=G.parts.map((p,i)=>{if(!G.pick.includes(i))return esc(p);const m=p.match(G.RX);const w=m[2];
+    return `${esc(m[1])}<input type="text" id="gap${bi}" data-i="${bi++}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="missing word ${bi}" style="width:${Math.max(4,w.length+2)}ch">${esc(m[3])}`}).join("");
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}${focusNote()}<span class="mono">${GS.i+1} of ${GS.list.length} · score ${GS.score}</span></div>
+   <div class="progress"><i style="width:${GS.i/GS.list.length*100}%"></i></div>
+   <section class="card"><div class="kind">Fill the ${bi>1?bi+" missing words":"missing word"}</div>
+    <p class="quote gapq">“${body}”</p>
+    <div id="hint"><button class="btn ghost" id="hintb">Show hint: speaker and meaning</button></div>
+    <div class="row end"><span class="mono" style="margin-right:auto">Enter jumps to the next empty gap, then checks</span><button class="btn primary" id="check">Check</button></div><div id="reveal"></div></section></div>`;
+  const ins=[...document.querySelectorAll(".gapq input")]; ins[0].focus();
+  ins.forEach((el,i)=>el.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(GS.done)return gapNext();const order=[...ins.slice(i+1),...ins.slice(0,i)],nxt=order.find(o=>!o.value.trim());nxt?nxt.focus():gapCheck()}}));
+  $("#hintb").onclick=()=>{$("#hint").innerHTML=`${whoLine(x)}<p style="margin:4px 0 0">${esc(x.meaning)}</p>`;GS.hint=true};
+  $("#check").onclick=gapCheck; GS.done=false; GS.hint=false;
+}
+function gapCheck(){
+  if(GS.done)return gapNext(); GS.done=true;
+  const x=byN(GS.list[GS.i]), ans=GS.g.ans;
+  let all=true, spell=false, fixes=[], oks=[];
+  document.querySelectorAll(".gapq input").forEach((el,i)=>{
+    const want=ans[i], got=norm(el.value), accept=[want,...((x.alt||{})[want.replace(/’/g,"'")]||[])].map(norm);
+    let ok=accept.includes(got); if(!ok&&got&&accept.some(a=>a.length>=5&&lev(a,got)<=1)){ok=true;spell=true}
+    oks.push(ok); el.readOnly=true; el.classList.add(ok?"ok":"bad"); if(!ok){all=false;fixes.push(want)}
+  });
+  if(all)GS.score++; else GS.miss.push(x.n); hit(x.n,all);
+  $("#reveal").className="answer";
+  $("#reveal").innerHTML=`${all?`<span class="score good">Correct${spell?" · check your spelling":""}</span>`:`<span class="fix">Answer: ${fixes.map(esc).join(", ")}</span>`}
+   <p class="quote sm gapans" style="margin:0">“${GS.g.parts.map((p,i)=>{const k=GS.g.pick.indexOf(i);if(k<0)return esc(p);const m=p.match(GS.g.RX);return`${esc(m[1])}<mark class="${oks[k]?"gok":"gbad"}">${esc(m[2])}</mark>${esc(m[3])}`}).join("")}”</p>
+   <span class="mono">Highlighted = the words that were missing · green right, red wrong</span>${whoLine(x)}<dl class="notes"><dt>Method</dt><dd>${esc(x.method)}</dd><dt>Meaning</dt><dd>${esc(x.meaning)}</dd></dl>`;
+  $("#check").textContent=GS.i+1>=GS.list.length?"See results →":"Next →"; $("#check").focus();
+}
+function gapNext(){GS.i++;gapCard()}
+
+/* ---------- LIGHTNING ---------- */
+let LS=null;
+VIEWS.lightning=()=>{
+  const best=S.best.lightning||0;
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}</div><section class="card">
+    <div class="kind">Lightning Round</div><h2 style="font-size:32px">60 seconds on the clock</h2>
+    <p style="margin:0">${CFG.lightIntro} Use the number keys to answer fast. A wrong answer costs 3 seconds.</p>
+    <p class="mono" style="margin:0">Best score: ${best}</p>
+    <div class="row"><button class="btn primary" id="go">Start</button></div></section></div>`;
+  $("#go").onclick=startLightning; $("#go").focus();
+};
+function startLightning(){LS={t:60,score:0,miss:[],seen:0,lock:false};lightCard();
+  timer=setInterval(()=>{LS.t--;const el=$("#timer");if(el){el.textContent=LS.t;el.classList.toggle("low",LS.t<=10)}if(LS.t<=0){clearInterval(timer);lightDone()}},1000)}
+function lightCard(){
+  const x=byN(pickWeighted(pool(),1)[0]), type=Math.random()<.5?"who":"act"; LS.cur={x,type};
+  let opts;
+  if(type==="who"){opts=shuffle([x.g,...shuffle(GROUPS.filter(g=>g!==x.g)).slice(0,3)]);LS.cur.ans=x.g}
+  else{opts=CFG.units.map((_,i)=>i+1);LS.cur.ans=actOf(x)}
+  LS.cur.opts=opts;
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}<span class="mono">score ${LS.score}</span><span class="timer ${LS.t<=10?"low":""}" id="timer">${LS.t}</span></div>
+   <section class="card"><div class="kind">${type==="who"?"Who says it?":CFG.unitQ}</div>
+    <p class="quote">“${qHTML(x.q)}”</p>
+    <div class="opts ${type==="act"?"acts":""}"${type==="act"?` style="grid-template-columns:repeat(${opts.length},minmax(0,1fr))"`:""}>${opts.map((o,i)=>`<button class="opt" data-i="${i}">${type==="act"?esc(CFG.unitsShort[o-1]):`<kbd>${i+1}</kbd>${esc(o)}`}</button>`).join("")}</div>
+   </section></div>`;
+  document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>lightAnswer(+b.dataset.i));
+  LS.lock=false;
+}
+function lightAnswer(i){
+  if(LS.lock||LS.t<=0)return; LS.lock=true;
+  const {opts,ans,x}=LS.cur, ok=opts[i]===ans, btns=document.querySelectorAll(".opt");
+  btns[i].classList.add(ok?"ok":"bad"); if(!ok){btns[opts.indexOf(ans)].classList.add("ok");LS.t=Math.max(0,LS.t-3);LS.miss.push(x.n)} else LS.score++;
+  hit(x.n,ok); setTimeout(()=>{if(!dead&&LS.t>0)lightCard()},ok?350:1100);
+}
+const onKey=e=>{
+  if(e.key==="Enter"&&!e.repeat&&!e.defaultPrevented&&document.contains(e.target)){const ag=document.getElementById("again");if(ag&&document.activeElement!==ag){e.preventDefault();ag.click();return}
+    if(view==="gap"&&GS&&GS.done&&document.activeElement.id!=="check"){e.preventDefault();gapNext();return}}
+  if(view==="lightning"&&LS&&LS.cur&&LS.t>0&&/^[1-5]$/.test(e.key)){const i=+e.key-1;if(i<LS.cur.opts.length)lightAnswer(i)}
+  if(view==="recall"&&RS&&RS.cur&&RS.cur.revealed&&/^[1-3]$/.test(e.key)&&document.activeElement.tagName!=="TEXTAREA"){gradeRecall(+e.key)}
+};
+document.addEventListener("keydown",onKey);
+function lightDone(){
+  const nb=LS.score>(S.best.lightning||0); if(nb){S.best.lightning=LS.score;save()}
+  endScreen("Lightning Round",LS.score,null,[...new Set(LS.miss)],"lightning",nb?"New best!":"");
+}
+
+/* ---------- SHARED END SCREEN ---------- */
+function endScreen(title,score,of,miss,again,extra=""){
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}</div><section class="card">
+   <div class="kind">${title} · done</div><div class="row"><div class="big">${score}${of?`<span style="font-size:28px" class="muted"> / ${of}</span>`:""}</div>${extra?`<span class="score good">${extra}</span>`:""}</div>
+   ${miss.length?`<div><span class="lbl">Fix these: cover each one and say it, then check</span><ul class="list">${miss.map(n=>{const x=byN(n);return`<li><span class="quote sm">“${qHTML(x.q)}”</span><br>${whoLine(x)}</li>`}).join("")}</ul></div>`:`<p style="margin:0">Clean sweep.</p>`}
+   <div class="row"><button class="btn primary" id="again" onclick="go('${again}')">Play again <span class="mono" style="color:inherit;opacity:.75">↵ Enter</span></button><button class="btn" onclick="go('recall')">Daily Recall</button></div></section></div>`;
+}
+
+/* ---------- THEME HUNT + CONTEXT LINKS ---------- */
+let HS=null;
+VIEWS.theme=()=>hunt("theme"); VIEWS.context=()=>hunt("context");
+function hunt(kind){
+  let label,sub,matches;
+  if(kind==="theme"){const ok=THEMES.filter(t=>Q.filter(x=>x.themes.includes(t)).length>=2);const t=ok[Math.random()*ok.length|0];label=t;matches=Q.filter(x=>x.themes.includes(t)).map(x=>x.n);sub="Select every quotation tagged with this theme."}
+  else{const c=CTX[Math.random()*CTX.length|0];label=c.name;sub=c.text;matches=c.links}
+  const size=kind==="theme"?8:6;
+  const pickM=shuffle(matches).slice(0,Math.min(matches.length,kind==="theme"?4:matches.length));
+  const others=shuffle(Q.map(x=>x.n).filter(n=>!matches.includes(n))).slice(0,size-pickM.length);
+  HS={kind,label,sub,set:new Set(pickM),tiles:shuffle([...pickM,...others]),sel:new Set(),done:false,round:(HS&&HS.kind===kind?HS.round:0)+1,total:(HS&&HS.kind===kind?HS.total:0)};
+  renderHunt();
+}
+function renderHunt(){
+  const {kind,label,sub,tiles}=HS;
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}<span class="mono">round ${HS.round} · total ${HS.total}</span></div>
+   <section class="card"><div class="kind">${kind==="theme"?"Theme Hunt":"Context Links"}</div>
+   <h2 style="font-size:34px">${esc(kind==="theme"?label[0].toUpperCase()+label.slice(1):label)}</h2>
+   ${kind==="context"?`<div class="ctx">${esc(sub)}<br><span class="mono">Which quotations would you use this context with?</span></div>`:`<p style="margin:0" class="muted">${sub} There are between 2 and 4.</p>`}
+   <div class="tiles">${tiles.map(n=>`<button class="tile" aria-pressed="false" data-n="${n}"><span class="mark">✓</span>“${qHTML(byN(n).q)}”</button>`).join("")}</div>
+   <div class="row end"><span class="mono" style="margin-right:auto" id="hres"></span><button class="btn primary" id="check">Check</button></div><div id="reveal"></div></section></div>`;
+  document.querySelectorAll(".tile").forEach(t=>t.onclick=()=>{if(HS.done)return;const n=+t.dataset.n,on=!HS.sel.has(n);on?HS.sel.add(n):HS.sel.delete(n);t.setAttribute("aria-pressed",on)});
+  $("#check").onclick=checkHunt;
+}
+function checkHunt(){
+  if(HS.done)return hunt(HS.kind); HS.done=true;
+  let ok=0,wrong=0;
+  document.querySelectorAll(".tile").forEach(t=>{const n=+t.dataset.n,isM=HS.set.has(n),on=HS.sel.has(n);t.disabled=true;t.setAttribute("aria-pressed","false");
+    const x=byN(n);
+    if(isM&&on){t.classList.add("ok");ok++;hit(n,true)}else if(isM){t.classList.add("miss");hit(n,false)}else if(on){t.classList.add("wrong");wrong++;hit(n,false)}
+    if(isM||on)t.insertAdjacentHTML("beforeend",`<span class="note">#${n} · ${esc(x.who)} · ${isM?(HS.kind==="theme"?esc(x.meaning):esc(x.method)):"themes: "+esc(x.themes.join(", "))}</span>`);
+    t.querySelector(".mark").textContent=isM?(on?"✓":"!"):(on?"✗":"");
+  });
+  const pts=Math.max(0,ok-wrong); HS.total+=pts;
+  $("#hres").textContent=`${ok}/${HS.set.size} found${wrong?` · ${wrong} wrong`:""} · +${pts}`;
+  $("#reveal").className="answer";
+  $("#reveal").innerHTML=`<p class="mono" style="margin:0">Green = found · dashed = missed · red = doesn't fit. Before moving on, say out loud how one green quotation shows ${HS.kind==="theme"?"this theme":"this context"}.</p>`;
+  $("#check").textContent="Next round →"; $("#check").focus(); renderHeader();
+}
+
+/* ---------- PLAY ORDER ---------- */
+let OS=null;
+VIEWS.order=()=>{
+  let src=pool(3);if(CFG.orderWithinUnit){const us=[...new Set(src.map(n=>byN(n).u))].filter(u=>src.filter(n=>byN(n).u===u).length>=3);const u=us[Math.random()*us.length|0];if(u)src=src.filter(n=>byN(n).u===u)}const pick=shuffle(src).slice(0,5); // distinct numbers = distinct positions
+  OS={pick,tiles:shuffle(pick),seq:[],done:false,round:(OS?OS.round:0)+1,total:OS?OS.total:0};renderOrder();
+};
+function renderOrder(){
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}<span class="mono">round ${OS.round} · total ${OS.total}</span></div>
+   <section class="card"><div class="kind">Play Order</div><p style="margin:0">${CFG.orderText} Tap again to undo.</p>${focusNote()}
+   <div class="tiles" style="grid-template-columns:1fr">${OS.tiles.map(n=>{const pos=OS.seq.indexOf(n);return`<button class="tile" aria-pressed="${pos>=0}" data-n="${n}"><span class="mark">${pos>=0?pos+1:""}</span>“${qHTML(byN(n).q)}”</button>`}).join("")}</div>
+   <div class="row end"><span class="mono" id="ores" style="margin-right:auto"></span><button class="btn primary" id="check" ${OS.seq.length<OS.pick.length?"disabled":""}>Check</button></div></section></div>`;
+  document.querySelectorAll(".tile").forEach(t=>t.onclick=()=>{if(OS.done)return;const n=+t.dataset.n,p=OS.seq.indexOf(n);p>=0?OS.seq.splice(p):OS.seq.push(n);renderOrder()});
+  $("#check").onclick=checkOrder;
+}
+function checkOrder(){
+  if(OS.done)return VIEWS.order(); OS.done=true;
+  const correct=[...OS.pick].sort((a,b)=>a-b); let ok=0;
+  document.querySelectorAll(".tile").forEach(t=>{const n=+t.dataset.n,want=correct.indexOf(n),got=OS.seq.indexOf(n),good=want===got;if(good)ok++;
+    t.disabled=true;t.classList.add(good?"ok":"wrong");t.querySelector(".mark").textContent=want+1;
+    t.insertAdjacentHTML("beforeend",`<span class="note">${refTxt(byN(n).ref)} · ${esc(byN(n).who)}${good?"":` · you put it ${got+1}`}</span>`);hit(n,good)});
+  // show in correct order
+  const box=document.querySelector(".tiles"); correct.forEach(n=>box.appendChild(box.querySelector(`[data-n="${n}"]`)));
+  OS.total+=ok; $("#ores").textContent=`${ok}/${OS.pick.length} in the right place`; $("#check").textContent="Next round →"; $("#check").disabled=false; $("#check").focus(); renderHeader();
+}
+
+/* ---------- EXAM PLAN ---------- */
+let ES=null;
+VIEWS.exam=()=>{
+  const ok=THEMES.filter(t=>Q.filter(x=>x.themes.includes(t)).length>=3), t=(FOCUS.theme!=="all"&&ok.includes(FOCUS.theme))?FOCUS.theme:ok[Math.random()*ok.length|0];
+  const stems=CFG.stems;
+  ES={t,stem:stems[Math.random()*stems.length|0],sel:[],step:1}; renderExam();
+};
+function renderExam(){
+  const {t,stem}=ES, tName=CFG.themeName[t]||t;
+  const head=`<div class="bar">${backBtn}<span class="mono">Step ${ES.step} of 2</span></div>
+   <section class="card"><div class="kind">Exam Plan</div><h2 style="font-size:clamp(24px,4.5vw,32px)">${CFG.examQ(stem,esc(tName))}</h2>`;
+  if(ES.step===1){
+    $("#app").innerHTML=`<div class="wrap" style="gap:14px">${head}
+     <p style="margin:0" class="muted">Choose the three quotations you would build your essay on. Try to spread them across the text.</p>
+     <div class="tiles">${Q.map(x=>`<button class="tile" aria-pressed="${ES.sel.includes(x.n)}" data-n="${x.n}" style="font-size:16px"><span class="mark">${ES.sel.includes(x.n)?ES.sel.indexOf(x.n)+1:""}</span>“${qHTML(x.q)}”</button>`).join("")}</div>
+     <div class="row end"><span class="mono" style="margin-right:auto">${ES.sel.length}/3 chosen</span><button class="btn primary" id="check" ${ES.sel.length<3?"disabled":""}>Check my picks</button></div></section></div>`;
+    document.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{const n=+b.dataset.n,i=ES.sel.indexOf(n);if(i>=0)ES.sel.splice(i,1);else if(ES.sel.length<3)ES.sel.push(n);const y=window.scrollY;renderExam();window.scrollTo(0,y)});
+    $("#check").onclick=()=>{ES.step=2;ES.sel.forEach(n=>hit(n,byN(n).themes.includes(ES.t)));ES.focus=ES.sel.find(n=>byN(n).themes.includes(ES.t))||Q.find(x=>x.themes.includes(ES.t)).n;renderExam();renderHeader()};
+  }else{
+    const fit=ES.sel.filter(n=>byN(n).themes.includes(t)), acts=new Set(ES.sel.map(n=>actOf(byN(n)))), others=Q.filter(x=>x.themes.includes(t)&&!ES.sel.includes(x.n));
+    const f=byN(ES.focus);
+    $("#app").innerHTML=`<div class="wrap" style="gap:14px">${head}
+     <div class="row"><span class="score ${fit.length===3?"good":fit.length?"mid":"low"}">${fit.length}/3 tagged with this theme</span><span class="score ${acts.size>=3?"good":"mid"}">spread over ${acts.size} ${CFG.unitWord.toLowerCase()}${acts.size>1?"s":""}</span></div>
+     <ul class="list">${ES.sel.map(n=>{const x=byN(n),g=x.themes.includes(t);return`<li style="border-color:${g?"var(--good)":"var(--bad)"}"><span class="quote sm">“${qHTML(x.q)}”</span><br><span class="mono">${g?"fits":"not tagged for this theme"} · ${refTxt(x.ref)}</span></li>`}).join("")}</ul>
+     ${others.length?`<p style="margin:0" class="muted">Other strong choices: ${others.map(x=>`#${x.n} “${esc(plain(x.q))}”`).join("; ")}.</p>`:""}
+     <div class="answer"><div class="kind">Now analyse one</div><p class="quote sm" style="margin:0">“${qHTML(f.q)}”</p>${whoLine(f)}
+      <div><label class="lbl" for="para">Write one sentence of analysis: method, effect, and context if you can</label><textarea id="para" rows="4" placeholder="${CFG.placeholderExam}"></textarea></div>
+      <div class="row end"><button class="btn primary" id="model">Compare with the bank</button></div><div id="reveal"></div></div></section></div>`;
+    $("#model").onclick=()=>{const typedSet=new Set(tokens($("#para").value).map(norm)),kws=keywords(f.method+" "+f.meaning),k=kws.filter(w=>stemHit(w,typedSet)).length,ctx=CTX.filter(c=>c.links.includes(f.n));
+      $("#reveal").innerHTML=`<span class="score ${k/kws.length>=.5?"good":"mid"}">${k}/${kws.length} key ideas mentioned</span>
+       <dl class="notes"><dt>Method</dt><dd>${esc(f.method)}</dd><dt>Meaning</dt><dd>${esc(f.meaning)}</dd><dt>Themes</dt><dd>${esc(f.themes.join(", "))}</dd></dl>
+       ${ctx.length?`<div class="ctx"><span class="eyebrow">Context to add</span><br>${ctx.map(c=>`<b>${esc(c.name)}:</b> ${esc(c.text)}`).join("<br>")}</div>`:`<p class="mono" style="margin:0">No context point is linked to this quotation in the bank.</p>`}
+       <div id="ai2"></div>
+       <div class="row"><button class="btn primary" onclick="go('exam')">New question</button><button class="btn" onclick="go('home')">Done</button></div>`;
+      $("#model").hidden=true;
+      aiBox("#ai2",{x:f,answer:()=>$("#para").value,task:"Essay question: "+CFG.examQ(ES.stem,CFG.themeName[ES.t]||ES.t).replace(/<[^>]+>/g,"")+" The student chose quotations "+ES.sel.map(n=>"#"+n).join(", ")+" and wrote one analytical sentence on this one."});};
+  }
+}
+
+/* ---------- EXAMINER PRACTICE (AI marked) ---------- */
+let XS=null;
+VIEWS.examiner=()=>{
+  const n=pickWeighted(pool(),1)[0],x=byN(n),t=x.themes[Math.random()*x.themes.length|0];XS={n};
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}${focusNote()}<span class="mono">#${n}</span></div>
+   <section class="card"><div class="kind">Examiner Practice</div>
+    <p class="quote">“${qHTML(x.q)}”</p>${whoLine(x)}
+    <p style="margin:0">How does this quotation show <b>${esc(CFG.themeName[t]||t)}</b>? Name a method, zoom in on one word, and add context if you can.</p>
+    <div><label class="lbl" for="xans">Your analysis</label><textarea id="xans" rows="5" placeholder="${CFG.author} uses … The word … suggests …"></textarea></div>
+    <div id="xai"></div>
+    <div class="row"><button class="btn" id="xbank">Show the bank notes</button><button class="btn primary" id="xnext">Next quotation →</button></div>
+    <div id="xnotes"></div></section></div>`;
+  aiBox("#xai",{x,answer:()=>$("#xans").value,task:`Explain how this quotation shows ${CFG.themeName[t]||t}, using method, a single key word, and context.`});
+  $("#xbank").onclick=()=>{const ctx=CTX.filter(c=>c.links.includes(n));$("#xnotes").className="answer";$("#xnotes").innerHTML=`<dl class="notes"><dt>Method</dt><dd>${esc(x.method)}</dd><dt>Meaning</dt><dd>${esc(x.meaning)}</dd><dt>Themes</dt><dd>${esc(x.themes.join(", "))}</dd></dl>${ctx.length?`<div class="ctx"><span class="eyebrow">Context</span><br>${ctx.map(c=>`<b>${esc(c.name)}:</b> ${esc(c.text)}`).join("<br>")}</div>`:""}`;$("#xbank").hidden=true};
+  $("#xnext").onclick=()=>{const typed=$("#xans").value.trim();if(typed.split(/\s+/).length>=6)hit(n,true);go("examiner")};
+  $("#xans").focus();
+};
+
+/* ---------- QUOTE BANK ---------- */
+function groups(list){
+  if(BS.group==="act")return CFG.units.map((l,i)=>[l,list.filter(x=>actOf(x)===i+1)]).filter(g=>g[1].length);
+  if(BS.group==="who")return CAST.map(c=>[c[0],list.filter(c[1])]).filter(g=>g[1].length);
+  if(BS.group==="theme")return THEMES.map(t=>[t[0].toUpperCase()+t.slice(1),list.filter(x=>x.themes.includes(t))]).filter(g=>g[1].length);
+  return list.length?[["",list]]:[]}
+const covered=(n,part)=>BS.cover===part&&!BS.open.has(n+part);
+function entry(x){const c=S.cards[x.n];return`<div class="entry"><div><div class="num">${x.n}</div><div class="pips" title="level ${c.box}/5">${[1,2,3,4,5].map(i=>`<i class="${c.box>=i?"on":""}"></i>`).join("")}</div></div><div style="min-width:0">
+     ${covered(x.n,"quote")?`<button class="cover" data-o="${x.n}quote">Say the quotation, then tap to check · ${esc(x.who)}, ${refTxt(x.ref)}</button>`:`<p class="quote sm" style="margin:0">“${qHTML(x.q)}”</p>`}
+     <div style="margin-top:4px">${whoLine(x)} <span class="mono">· ${c.right}✓ ${c.wrong}✗</span></div>
+     ${covered(x.n,"notes")?`<button class="cover" style="margin-top:8px" data-o="${x.n}notes">Say the method, meaning and themes, then tap to check</button>`:`<dl class="notes"><dt>Method</dt><dd>${esc(x.method)}</dd><dt>Meaning</dt><dd>${esc(x.meaning)}</dd><dt>Themes</dt><dd>${esc(x.themes.join(", "))}</dd></dl>`}
+   </div></div>`}
+let BS={cover:"none",group:"act",open:new Set()};
+VIEWS.bank=()=>{
+  const list=Q.filter(inFocus);
+  $("#app").innerHTML=`<div class="wrap" style="gap:14px"><div class="bar">${backBtn}</div>
+   <section class="card"><div class="kind">Quote Bank</div>
+   ${focusBar()}
+   <div class="row" style="gap:18px"><div><span class="lbl">Group by</span><div class="seg" id="gseg">${[["act",CFG.unitWord],["who",CFG.castWord],["theme","Theme"],["none","Number"]].map(([v,l])=>`<button aria-pressed="${BS.group===v}" data-g="${v}">${l}</button>`).join("")}</div></div>
+    <div><span class="lbl">Cover</span><div class="seg">${[["none","Nothing"],["quote","Quotes"],["notes","Notes"]].map(([v,l])=>`<button aria-pressed="${BS.cover===v}" data-c="${v}">${l}</button>`).join("")}</div></div></div>
+   <div>${groups(list).map(([g,items])=>`${g?`<h3 class="grp">${esc(g)} <span class="mono">${items.length} quote${items.length>1?"s":""}</span></h3>`:""}${items.map(entry).join("")}`).join("")||`<p class="muted">No quotations match these filters. Try clearing one.</p>`}</div>
+   <div class="answer"><span class="kind">Context</span><ul class="list">${CTX.map(c=>`<li><b>${esc(c.name)}:</b> ${esc(c.text)} <span class="mono">Use with ${c.links.map(n=>"#"+n).join(", ")}</span></li>`).join("")}</ul></div>
+   <div class="row" data-dl ${CAP.downloads?"":"hidden"}><button class="btn" id="dldeck">Export flashcards (CSV for Anki or Quizlet)</button><button class="btn" id="dlweak">Export my weakest 8</button><span class="mono" id="dlmsg"></span></div>
+   <div class="row" id="resetrow"><button class="btn ghost danger" id="reset">Reset my progress</button></div>
+   </section></div>`;
+  wireFocus(VIEWS.bank);
+  document.querySelectorAll("#gseg button").forEach(b=>b.onclick=()=>{BS.group=b.dataset.g;const y=window.scrollY;VIEWS.bank();window.scrollTo(0,y)});
+  document.querySelectorAll(".seg:not(#gseg) button").forEach(b=>b.onclick=()=>{BS.cover=b.dataset.c;BS.open.clear();const y=window.scrollY;VIEWS.bank();window.scrollTo(0,y)});
+  document.querySelectorAll(".cover").forEach(b=>b.onclick=()=>{BS.open.add(b.dataset.o);const y=window.scrollY;VIEWS.bank();window.scrollTo(0,y)});
+  $("#dldeck").onclick=()=>exportFile("deck");$("#dlweak").onclick=()=>exportFile("weak");
+  $("#reset").onclick=()=>{$("#resetrow").innerHTML=`<span>This clears all levels, scores and your streak.</span><button class="btn primary" id="yes">Yes, reset</button><button class="btn" id="no">Cancel</button>`;
+    $("#yes").onclick=()=>{S=blank();save();go("home")};$("#no").onclick=()=>VIEWS.bank()};
+};
+
+/* ---------- STATIC HEADER FOR THIS TEXT ---------- */
+$("#eyebrow").textContent="GCSE English Literature · "+CFG.eyebrow;
+$("#h1").innerHTML=`${esc(CFG.title)} <em>Recall</em>`;
+$("#tag").textContent=`${Q.length} quotations. Say them before you see them.`;
+$("#ckfirst").textContent=`#1 ${CFG.units[Q[0].u-1]}`;
+$("#cklast").textContent=`#${Q.length} ${CFG.units[Q[Q.length-1].u-1]}`;
+$("#candles").style.setProperty("--n",Q.length);
+document.title=CFG.title+" Recall · English Quote Recall";
+go("home");
+return ()=>{dead=true;clearInterval(timer);document.removeEventListener("keydown",onKey)};
+}
+
+/* ---------- TEXT SWITCHER ---------- */
+const WORK_KEY="english-recall-work";
+let teardown=null, current=null;
+function secureCount(id){const w=WORKS[id];try{const p=JSON.parse(localStorage.getItem(w.CFG.key)||"null");if(!p||!p.cards)return 0;return Object.values(p.cards).filter(c=>c&&c.box>=4).length}catch(e){return 0}}
+function renderWorks(){
+  document.getElementById("works").innerHTML=WORK_ORDER.map(id=>{const w=WORKS[id];return`<button class="work" role="tab" aria-selected="${id===current}" data-w="${id}">${w.CFG.work.replace(/&/g,"&amp;")}<small>${secureCount(id)}/${w.Q.length}</small></button>`}).join("");
+  document.querySelectorAll("#works .work").forEach(b=>b.onclick=()=>selectWork(b.dataset.w));
+}
+function selectWork(id,{push=true}={}){
+  if(!WORKS[id])id=WORK_ORDER[0];
+  if(teardown)teardown();
+  current=id;
+  document.documentElement.setAttribute("data-work",id);
+  try{localStorage.setItem(WORK_KEY,id)}catch(e){}
+  if(push&&location.hash!=="#"+id)history.replaceState(null,"","#"+id);
+  teardown=boot(WORKS[id]);
+  renderWorks();
+  window.addEventListener("storage",renderWorks,{once:true});
+}
+window.addEventListener("hashchange",()=>{const id=location.hash.slice(1);if(WORKS[id]&&id!==current)selectWork(id,{push:false})});
+(function(){
+  const fromHash=location.hash.slice(1);let saved=null;try{saved=localStorage.getItem(WORK_KEY)}catch(e){}
+  selectWork(WORKS[fromHash]?fromHash:(WORKS[saved]?saved:WORK_ORDER[0]));
+})();
+</script>
+</body>
+</html>
